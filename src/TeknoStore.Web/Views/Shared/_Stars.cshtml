@@ -1,0 +1,5 @@
+@model (double Average, int Count)
+<div class="stars" title="@Model.Average.ToString("0.0") / 5">
+    <span class="stars-back">★★★★★<span class="stars-front" style="width:@((Model.Average * 20).ToString(System.Globalization.CultureInfo.InvariantCulture))%">★★★★★</span></span>
+    <small>(@Model.Count)</small>
+</div>

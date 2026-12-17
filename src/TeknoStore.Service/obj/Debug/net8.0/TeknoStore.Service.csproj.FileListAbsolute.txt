@@ -1,0 +1,15 @@
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\bin\Debug\net8.0\TeknoStore.Service.deps.json
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\bin\Debug\net8.0\TeknoStore.Service.dll
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\bin\Debug\net8.0\TeknoStore.Service.pdb
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\bin\Debug\net8.0\TeknoStore.Core.dll
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\bin\Debug\net8.0\TeknoStore.Core.pdb
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.csproj.AssemblyReference.cache
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.AssemblyInfoInputs.cache
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.AssemblyInfo.cs
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.csproj.CoreCompileInputs.cache
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoSto.3C3A42D0.Up2Date
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.dll
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\refint\TeknoStore.Service.dll
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\TeknoStore.Service.pdb
+C:\Users\Murat\source\repos\TeknoStore\src\TeknoStore.Service\obj\Debug\net8.0\ref\TeknoStore.Service.dll

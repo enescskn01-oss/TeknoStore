@@ -1,0 +1,17 @@
+@model (string Id, string Title, string? Link, List<Product> Products)
+<section class="mb-5">
+    <div class="section-head">
+        <h2>@Model.Title</h2>
+        <div>
+            @if (Model.Link != null) { <a href="@Model.Link">Tümünü gör →</a> }
+            <button type="button" data-scroll="@Model.Id" data-dir="-1" aria-label="Sola kaydır">‹</button>
+            <button type="button" data-scroll="@Model.Id" data-dir="1" aria-label="Sağa kaydır">›</button>
+        </div>
+    </div>
+    <div class="rail" id="@Model.Id">
+        @foreach (var p in Model.Products)
+        {
+            <partial name="_ProductCard" model="p" />
+        }
+    </div>
+</section>

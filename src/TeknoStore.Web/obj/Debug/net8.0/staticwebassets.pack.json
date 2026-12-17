@@ -1,0 +1,877 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_105939043.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_105939043.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_106093714.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_106093714.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_120111127.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_120111127.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_120121342.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_120121342.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_134715875.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_134715875.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_134978135.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_134978135.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_135299644.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_135299644.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_137559375.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_137559375.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_139759078.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_139759078.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_141636147.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_141636147.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_141787213.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_141787213.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_143764579.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_143764579.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_143903134.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_143903134.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_144818964.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_144818964.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_145516793.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_145516793.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_145518548.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_145518548.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_145571552.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_145571552.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_145823027.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_145823027.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_146916100.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_146916100.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_147380889.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_147380889.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_147696031.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_147696031.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148067785.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148067785.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148069979.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148069979.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148074818.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148074818.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148121453.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148121453.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148123700.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148123700.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148333378.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148333378.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148534679.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148534679.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148801633.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148801633.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_148801674.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_148801674.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_149860847.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_149860847.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_150022053.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_150022053.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_151145145.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_151145145.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_151147735.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_151147735.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_151815702.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_151815702.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_152389314.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_152389314.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_153487689.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_153487689.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_153805803.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_153805803.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_155132550.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_155132550.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_155132993.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_155132993.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_155420735.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_155420735.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_155805417.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_155805417.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_155909144.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_155909144.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157176117.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157176117.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157344076.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157344076.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157496719.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157496719.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157497225.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157497225.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157549287.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157549287.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157571501.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157571501.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_157627344.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_157627344.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_158436241.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_158436241.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_158593595.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_158593595.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160108968.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160108968.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160109233.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160109233.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160245398.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160245398.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160527031.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160527031.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160682627.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160682627.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_160682684.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_160682684.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161249872.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161249872.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161468668.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161468668.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161684006.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161684006.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161684648.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161684648.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161685725.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161685725.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161686075.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161686075.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161686207.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161686207.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161686349.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161686349.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161686466.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161686466.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161686814.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161686814.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161687923.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161687923.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161688196.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161688196.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161688317.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161688317.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_161693256.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_161693256.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_162063273.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_162063273.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_162849969.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_162849969.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_164371869.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_164371869.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_164415780.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_164415780.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_164813942.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_164813942.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_165045336.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_165045336.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_165220499.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_165220499.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_165383748.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_165383748.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_165960635.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_165960635.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_165994877.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_165994877.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166288369.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166288369.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166412366.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166412366.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166558066.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166558066.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166558099.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166558099.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166560551.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166560551.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166565492.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166565492.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166566552.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166566552.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166598140.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166598140.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166733936.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166733936.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166734471.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166734471.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_166777851.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_166777851.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_167404315.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_167404315.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_167414499.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_167414499.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_167525392.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_167525392.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_167937690.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_167937690.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_168002675.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_168002675.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_168115001.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_168115001.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_168122989.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_168122989.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_168919664.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_168919664.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170117499.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170117499.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170536744.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170536744.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170570416.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170570416.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170590459.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170590459.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170669934.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170669934.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_170708777.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_170708777.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_171221977.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_171221977.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_171222052.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_171222052.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_171260577.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_171260577.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_171447067.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_171447067.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_171447329.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_171447329.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172208134.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172208134.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172285210.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172285210.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172288032.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172288032.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172296665.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172296665.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172344203.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172344203.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172344271.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172344271.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172344401.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172344401.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172344443.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172344443.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172344496.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172344496.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_172938804.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_172938804.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_173957259.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_173957259.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_173959896.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_173959896.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174068917.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174068917.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174184807.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174184807.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174193205.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174193205.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174194193.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174194193.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174309727.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174309727.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174729076.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174729076.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_174779847.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_174779847.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175005896.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175005896.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175006200.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175006200.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175198805.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175198805.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175199233.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175199233.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175227550.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175227550.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175438791.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175438791.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175438979.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175438979.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175677854.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175677854.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175677976.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175677976.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_175678160.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_175678160.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_176107927.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_176107927.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_176126196.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_176126196.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_176590771.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_176590771.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_176591073.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_176591073.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_178114726.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_178114726.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_178527573.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_178527573.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_178708661.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_178708661.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_178838660.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_178838660.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179113022.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179113022.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179355126.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179355126.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179383486.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179383486.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179388244.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179388244.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179953802.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179953802.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179955040.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179955040.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179955616.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179955616.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179956204.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179956204.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179956738.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179956738.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_179956810.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_179956810.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_180128066.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_180128066.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_180399621.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_180399621.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_180685008.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_180685008.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_181121185.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_181121185.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_182551095.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_182551095.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_182560583.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_182560583.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_182905890.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_182905890.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_182968173.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_182968173.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183432688.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183432688.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183463112.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183463112.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183463169.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183463169.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183560224.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183560224.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183631015.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183631015.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183781869.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183781869.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183783173.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183783173.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183783691.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183783691.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183891979.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183891979.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_183930385.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_183930385.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_184357916.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_184357916.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_184614911.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_184614911.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_184636276.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_184636276.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_184636418.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_184636418.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_185161217.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_185161217.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_185161263.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_185161263.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_185166332.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_185166332.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_185205857.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_185205857.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_186139468.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_186139468.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_186548919.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_186548919.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_186759755.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_186759755.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_186766976.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_186766976.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_188460203.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_188460203.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_188464468.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_188464468.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_188464986.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_188464986.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_188688424.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_188688424.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_188833489.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_188833489.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189039624.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189039624.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189386456.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189386456.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189671911.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189671911.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189672005.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189672005.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189742739.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189742739.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_189903170.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_189903170.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_190396718.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_190396718.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_56417620.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_56417620.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_81439723.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_81439723.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\img\\urunler\\ASSET_MMS_89947512.jpg",
+      "PackagePath": "staticwebassets\\img\\urunler\\ASSET_MMS_89947512.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\lib\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\lib\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\lib\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\lib\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\lib\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\uploads\\39c80137c2494852b196207e985aef53.jpg",
+      "PackagePath": "staticwebassets\\uploads\\39c80137c2494852b196207e985aef53.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\uploads\\a08e5d276e6a48bfb4f624467d4f4d25.png",
+      "PackagePath": "staticwebassets\\uploads\\a08e5d276e6a48bfb4f624467d4f4d25.png"
+    },
+    {
+      "Id": "C:\\Users\\Murat\\source\\repos\\TeknoStore\\src\\TeknoStore.Web\\wwwroot\\uploads\\e8e1f526377446a6a6a88922f48c11d1.png",
+      "PackagePath": "staticwebassets\\uploads\\e8e1f526377446a6a6a88922f48c11d1.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TeknoStore.Web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TeknoStore.Web.props",
+      "PackagePath": "build\\TeknoStore.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TeknoStore.Web.props",
+      "PackagePath": "buildMultiTargeting\\TeknoStore.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TeknoStore.Web.props",
+      "PackagePath": "buildTransitive\\TeknoStore.Web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

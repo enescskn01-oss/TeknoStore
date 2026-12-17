@@ -1,0 +1,83 @@
+@model ProductListViewModel
+@{
+    var f = Model.Filter;
+    var category = Model.Categories.FirstOrDefault(c => c.Id == f.CategoryId);
+    var title = category?.Name ?? (f.OnSaleOnly ? "Fırsat Ürünleri" : f.Search != null ? $"\"{f.Search}\" araması" : "Tüm Ürünler");
+    ViewData["Title"] = title;
+    var sorts = new[] { ("yeni", "En yeni"), ("cok-satan", "Çok satanlar"), ("puan", "En yüksek puan"), ("ucuz", "Fiyat: artan"), ("pahali", "Fiyat: azalan"), ("ad", "Ada göre") };
+    var current = Model.Result.Page;
+    var last = Model.Result.TotalPages;
+}
+<nav class="crumbs" aria-label="breadcrumb">
+    <a asp-controller="Home" asp-action="Index">Ana sayfa</a> / <a asp-action="Index">Ürünler</a> / <span>@title</span>
+</nav>
+
+<div class="row g-4">
+<form method="get" id="filtre" class="col-lg-3">
+    <input type="hidden" name="Search" value="@f.Search" />
+    <aside>
+        <div class="panel">
+            <h2>Filtreler</h2>
+            <label class="form-label" for="CategoryId">Kategori</label>
+            <select class="form-select mb-3" id="CategoryId" name="CategoryId" data-autosubmit>
+                <option value="">Tümü</option>
+                @foreach (var c in Model.Categories)
+                {
+                    <option value="@c.Id" selected="@(f.CategoryId == c.Id)">@c.Name</option>
+                }
+            </select>
+            <label class="form-label" for="Brand">Marka</label>
+            <select class="form-select mb-3" id="Brand" name="Brand" data-autosubmit>
+                <option value="">Tümü</option>
+                @foreach (var b in Model.Brands)
+                {
+                    <option value="@b" selected="@(f.Brand == b)">@b</option>
+                }
+            </select>
+            <span class="form-label d-block">Fiyat aralığı (₺)</span>
+            <div class="input-group mb-3">
+                <input class="form-control" type="number" min="0" name="MinPrice" value="@f.MinPrice" placeholder="En az" aria-label="En az fiyat" />
+                <input class="form-control" type="number" min="0" name="MaxPrice" value="@f.MaxPrice" placeholder="En çok" aria-label="En çok fiyat" />
+            </div>
+            <label class="form-label" for="MinRating">Puan</label>
+            <select class="form-select mb-3" id="MinRating" name="MinRating" data-autosubmit>
+                <option value="">Tümü</option>
+                <option value="4" selected="@(f.MinRating == 4)">4 yıldız ve üzeri</option>
+                <option value="3" selected="@(f.MinRating == 3)">3 yıldız ve üzeri</option>
+            </select>
+            <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="InStockOnly" name="InStockOnly" value="true" checked="@f.InStockOnly" data-autosubmit />
+                <label class="form-check-label" for="InStockOnly">Stoktakiler</label>
+            </div>
+            <div class="form-check form-switch mb-3">
+                <input class="form-check-input" type="checkbox" id="OnSaleOnly" name="OnSaleOnly" value="true" checked="@f.OnSaleOnly" data-autosubmit />
+                <label class="form-check-label" for="OnSaleOnly">İndirimdekiler</label>
+            </div>
+            <button class="btn btn-primary w-100 mb-2" type="submit">Uygula</button>
+            <a class="btn btn-outline-secondary w-100" asp-action="Index">Temizle</a>
+        </div>
+    </aside>
+</form>
+<section class="col-lg-9">
+        <div class="list-head mb-3">
+            <div><h1>@title</h1><span>@Model.Result.TotalCount ürün</span></div>
+            <select class="form-select w-auto" name="Sort" form="filtre" data-autosubmit aria-label="Sıralama">
+                @foreach (var (value, text) in sorts)
+                {
+                    <option value="@value" selected="@(f.Sort == value)">@text</option>
+                }
+            </select>
+        </div>
+        @if (Model.Result.Items.Count == 0)
+        {
+            <div class="empty">@Icon.Draw("search", 44)<h2>Sonuç bulunamadı</h2><p>Filtreleri değiştirerek tekrar deneyin.</p></div>
+        }
+        <div class="p-grid">
+            @foreach (var p in Model.Result.Items)
+            {
+                <partial name="_ProductCard" model="p" />
+            }
+        </div>
+        <partial name="_Pager" model='new PagerModel(current, last, "Page")' />
+</section>
+</div>

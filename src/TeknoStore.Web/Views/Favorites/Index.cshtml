@@ -1,0 +1,14 @@
+@model PagedResult<Product>
+@{ ViewData["Title"] = "Favorilerim"; }
+<h1 class="page-title">Favorilerim</h1>
+@if (Model.TotalCount == 0)
+{
+    <div class="empty">@Icon.Draw("heart", 44)<h2>Henüz favoriniz yok</h2><a class="btn btn-primary" asp-controller="Products" asp-action="Index">Ürünleri keşfet</a></div>
+}
+<div class="p-grid wide">
+    @foreach (var p in Model.Items)
+    {
+        <partial name="_ProductCard" model="p" />
+    }
+</div>
+<partial name="_Pager" model="new PagerModel(Model.Page, Model.TotalPages)" />

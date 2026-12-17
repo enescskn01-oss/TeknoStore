@@ -1,0 +1,29 @@
+@model PagedResult<Order>
+@{ ViewData["Title"] = "Siparişler"; var status = ViewData["Status"] as OrderStatus?; }
+<h1 class="page-title">Siparişler <small>(@Model.TotalCount)</small></h1>
+<div class="d-flex flex-wrap gap-2 mb-3">
+    <a class="btn btn-sm @(status == null ? "btn-primary" : "btn-outline-primary")" asp-action="Index">Tümü</a>
+    @foreach (var s in Enum.GetValues<OrderStatus>())
+    {
+        <a class="btn btn-sm @(status == s ? "btn-primary" : "btn-outline-primary")" asp-action="Index" asp-route-status="@s">@Format.Status(s)</a>
+    }
+</div>
+<div class="panel">
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead><tr><th>No</th><th>Tarih</th><th>Müşteri</th><th>Şehir</th><th>Ürün</th><th>Tutar</th><th>Durum</th><th></th></tr></thead>
+            <tbody>
+                @foreach (var o in Model.Items)
+                {
+                    <tr>
+                        <td>#@o.Id</td><td class="text-nowrap">@o.CreatedAt.ToString("dd.MM.yyyy HH:mm")</td><td>@o.FullName</td><td>@o.City</td>
+                        <td>@o.Items.Sum(i => i.Quantity)</td><td class="text-nowrap">@Format.Money(o.Total)</td>
+                        <td><span class="badge @Format.StatusClass(o.Status)">@Format.Status(o.Status)</span></td>
+                        <td><a class="btn btn-sm btn-outline-primary" asp-action="Details" asp-route-id="@o.Id">Detay</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pager" model="new PagerModel(Model.Page, Model.TotalPages)" />
+</div>

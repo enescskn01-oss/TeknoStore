@@ -1,0 +1,18 @@
+﻿basladi
+DOSYA SILINDI src\TeknoStore.Service\FakePaymentService.cs
+DOSYA SILINDI src\TeknoStore.Web\Views\Home\About.cshtml
+DOSYA SILINDI src\TeknoStore.Web\Views\Home\Credits.cshtml
+KALAN IZ 0
+SQL DOSYASI 534848 bayt
+DENEME AspNetRoles beklenen=2 olusan=2
+DENEME AspNetUsers beklenen=26 olusan=26
+DENEME AspNetUserRoles beklenen=26 olusan=26
+DENEME Categories beklenen=14 olusan=14
+DENEME Products beklenen=204 olusan=204
+DENEME Coupons beklenen=4 olusan=4
+DENEME Orders beklenen=220 olusan=220
+DENEME OrderItems beklenen=318 olusan=318
+DENEME Reviews beklenen=699 olusan=699
+DENEME Favorites beklenen=27 olusan=27
+KALAN TeknoStoreV2
+TAMAM

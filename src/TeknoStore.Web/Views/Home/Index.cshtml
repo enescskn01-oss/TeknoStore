@@ -1,0 +1,63 @@
+@model HomeViewModel
+@{
+    ViewData["Title"] = "Teknoloji Mağazası";
+    var slides = new[]
+    {
+        ("Yeni nesil telefonlar", "Amiral gemisinden bütçe dostuna onlarca model.", "slide-a"),
+        ("Her işe uygun bilgisayar", "Öğrenci, ofis ve oyun için dizüstü seçenekleri.", "slide-b"),
+        ("Tablet ile her yerde", "İş ve eğlence tek ekranda.", "slide-c")
+    };
+}
+<div id="hero" class="carousel slide hero mb-4" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        @for (var i = 0; i < Model.Hero.Count && i < slides.Length; i++)
+        {
+            var p = Model.Hero[i];
+            <div class="carousel-item @(i == 0 ? "active" : "")" data-bs-interval="5000">
+                <div class="hero-slide @slides[i].Item3">
+                    <div>
+                        <span class="eyebrow">TeknoStore kampanyası</span>
+                        <h1>@slides[i].Item1</h1>
+                        <p>@slides[i].Item2</p>
+                        <a class="btn btn-light btn-lg" asp-controller="Products" asp-action="Index" asp-route-CategoryId="@p.CategoryId">Hemen incele</a>
+                    </div>
+                    <a class="slide-img" asp-controller="Products" asp-action="Details" asp-route-id="@p.Id"><img src="@p.ImageUrl" alt="@p.Name" /></a>
+                </div>
+            </div>
+        }
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#hero" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Önceki</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#hero" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Sonraki</span></button>
+</div>
+
+<div class="cat-grid mb-5">
+    @foreach (var t in Model.Categories)
+    {
+        <a class="cat-tile" asp-controller="Products" asp-action="Index" asp-route-CategoryId="@t.Category.Id">
+            <img src="@t.ImageUrl" alt="" loading="lazy" />
+            <b>@t.Category.Name</b>
+            <span>@t.Count ürün</span>
+        </a>
+    }
+</div>
+
+<partial name="_Rail" model='("firsat", "Günün fırsatları", Url.Action("Index", "Products", new { OnSaleOnly = true }), Model.Deals)' />
+<partial name="_Rail" model='("cok", "Çok satanlar", Url.Action("Index", "Products", new { Sort = "cok-satan" }), Model.BestSellers)' />
+
+<div class="promo mb-5">
+    <div><h2>İlk alışverişe %10 indirim</h2><p>Sepette <b>HOSGELDIN10</b> kodunu kullan, 1.000 ₺ üzeri alışverişte kazan.</p></div>
+    <a class="btn btn-light" asp-controller="Account" asp-action="Register">Hemen üye ol</a>
+</div>
+
+<partial name="_Rail" model='("yeni", "Yeni gelenler", Url.Action("Index", "Products"), Model.Newest)' />
+<partial name="_Rail" model='("vitrin", "Sizin için seçtiklerimiz", (string?)null, Model.Featured)' />
+
+<section>
+    <div class="section-head"><h2>Markalar</h2></div>
+    <div class="brands">
+        @foreach (var b in Model.Brands)
+        {
+            <a asp-controller="Products" asp-action="Index" asp-route-Brand="@b">@b</a>
+        }
+    </div>
+</section>

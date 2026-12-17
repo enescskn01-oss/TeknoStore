@@ -1,0 +1,115 @@
+@model ProductDetailViewModel
+@{
+    var p = Model.Product;
+    ViewData["Title"] = p.Name;
+    var favorite = (Context.Items["favorites"] as HashSet<int>);
+    var specs = p.Specs.Split('\n', StringSplitOptions.RemoveEmptyEntries).Select(l => l.Split(':', 2)).Where(x => x.Length == 2).ToList();
+}
+<nav class="crumbs" aria-label="breadcrumb">
+    <a asp-controller="Home" asp-action="Index">Ana sayfa</a> /
+    <a asp-action="Index" asp-route-CategoryId="@p.CategoryId">@p.Category?.Name</a> / <span>@p.Brand</span>
+</nav>
+<div class="row g-4 mb-5">
+    <div class="col-lg-6">
+        <div class="detail-media">
+            @if (p.DiscountPercent > 0) { <span class="badge-off">%@p.DiscountPercent indirim</span> }
+            <img src="@p.ImageUrl" alt="@p.Name" />
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <a class="p-brand" lang="en" asp-action="Index" asp-route-Brand="@p.Brand">@p.Brand</a>
+        <h1 class="detail-title">@p.Name</h1>
+        <a href="#yorumlar" class="text-decoration-none"><partial name="_Stars" model="(p.RatingAverage, p.RatingCount)" /></a>
+        <div class="buy-box">
+            <div class="detail-price">
+                @if (p.DiscountPercent > 0) { <del>@Format.Money(p.OldPrice!.Value)</del> }
+                <strong>@Format.Money(p.Price)</strong>
+                <small>KDV dahil · 4 taksitte aylık @Format.Money(Math.Round(p.Price / 4, 2))</small>
+            </div>
+            @if (p.Stock > 0)
+            {
+                <p class="stock ok">● Stokta var @(p.Stock < 5 ? $"— son {p.Stock} adet" : "")</p>
+                <form asp-controller="Cart" asp-action="Add" method="post" class="d-flex flex-wrap gap-2">
+                    <input type="hidden" name="productId" value="@p.Id" />
+                    <input class="form-control qty" type="number" name="quantity" value="1" min="1" max="@p.Stock" aria-label="Adet" />
+                    <button class="btn btn-buy btn-lg flex-grow-1" type="submit">Sepete ekle</button>
+                    <button class="btn btn-primary btn-lg" type="submit" name="buyNow" value="true">Hemen al</button>
+                </form>
+            }
+            else
+            {
+                <p class="stock no">● Stokta yok</p>
+            }
+            <form asp-controller="Favorites" asp-action="Toggle" method="post" class="mt-2">
+                <input type="hidden" name="productId" value="@p.Id" />
+                <input type="hidden" name="returnUrl" value="/Products/Details/@p.Id" />
+                <button class="btn btn-outline-secondary w-100" type="submit">@Icon.Draw("heart", 16) @(favorite?.Contains(p.Id) == true ? "Favorilerden çıkar" : "Favorilere ekle")</button>
+            </form>
+        </div>
+        <ul class="assure">
+            <li>@Icon.Draw("truck") 1-3 iş gününde kargoda</li>
+            <li>@Icon.Draw("shield") 2 yıl garanti</li>
+            <li>@Icon.Draw("refresh") 14 gün içinde iade</li>
+        </ul>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-lg-6">
+        <div class="panel h-100">
+            <h2>Ürün açıklaması</h2>
+            <p>@p.Description</p>
+            <h2 class="mt-4">Teknik özellikler</h2>
+            <table class="table table-striped mb-0">
+                <tbody>
+                    @foreach (var spec in specs)
+                    {
+                        <tr><th scope="row">@spec[0]</th><td>@spec[1].Trim()</td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="col-lg-6" id="yorumlar">
+        <div class="panel h-100">
+            <h2>Değerlendirmeler (@Model.Reviews.TotalCount)</h2>
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                <form asp-action="Review" asp-route-id="@p.Id" method="post" class="review-form">
+                    <div class="d-flex gap-2 mb-2">
+                        <select class="form-select w-auto" name="rating" aria-label="Puan">
+                            @for (var i = 5; i >= 1; i--)
+                            {
+                                <option value="@i" selected="@(Model.MyReview?.Rating == i)">@i yıldız</option>
+                            }
+                        </select>
+                        <button class="btn btn-primary" type="submit">@(Model.MyReview == null ? "Yorum yap" : "Yorumu güncelle")</button>
+                    </div>
+                    <textarea class="form-control" name="comment" rows="2" minlength="3" maxlength="500" required placeholder="Ürün hakkındaki düşünceniz" aria-label="Yorum">@Model.MyReview?.Comment</textarea>
+                </form>
+            }
+            else
+            {
+                <p><a asp-controller="Account" asp-action="Login" asp-route-returnUrl="/Products/Details/@p.Id">Yorum yapmak için giriş yapın.</a></p>
+            }
+            <div class="reviews">
+                @foreach (var r in Model.Reviews.Items)
+                {
+                    <div class="review">
+                        <div class="d-flex justify-content-between">
+                            <b>@r.UserName</b><small>@Format.Date(r.CreatedAt)</small>
+                        </div>
+                        <span class="text-warning">@(new string('★', r.Rating))@(new string('☆', 5 - r.Rating))</span>
+                        <p>@r.Comment</p>
+                    </div>
+                }
+            </div>
+            <partial name="_Pager" model='new PagerModel(Model.Reviews.Page, Model.Reviews.TotalPages, "yorumSayfa", "#yorumlar")' />
+        </div>
+    </div>
+</div>
+
+@if (Model.Related.Count > 0)
+{
+    <partial name="_Rail" model='("benzer", "Benzer ürünler", Url.Action("Index", new { CategoryId = p.CategoryId }), Model.Related)' />
+}

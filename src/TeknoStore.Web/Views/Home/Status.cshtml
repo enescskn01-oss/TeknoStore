@@ -1,0 +1,4 @@
+@model int
+@{ ViewData["Title"] = "Sayfa açılamadı"; }
+<h1 class="h3">@(Model == 404 ? "Aradığınız sayfa bulunamadı" : "İstek tamamlanamadı (" + Model + ")")</h1>
+<p><a asp-controller="Home" asp-action="Index">Ana sayfaya dön</a></p>

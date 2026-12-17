@@ -1,0 +1,1634 @@
+[
+{
+"c": "Laptop",
+"n": "ASUS Vivobook 15 X1504VA-BQ5383W/Intel® Core™ 5 120U İşlemci/8 GB RAM/512 GB SSD/15.6\"/W11 Laptop Mavi",
+"b": "ASUS",
+"p": 35999.0,
+"o": null,
+"i": "ASSET_MMS_167937690"
+},
+{
+"c": "Laptop",
+"n": "MONSTER Abra A5 V22.4.7/Intel Core 5 205H İşlemci/8 GB RAM/500 GB SSD/RTX 3050 Ekran Kartı/15.6\"/W11 Laptop",
+"b": "Monster",
+"p": 46499.0,
+"o": null,
+"i": "ASSET_MMS_190396718"
+},
+{
+"c": "Laptop",
+"n": "LENOVO IdeaPad Slim 3/AMD Ryzen 3 30/8 GB RAM/512 GB SSD/15.6\" FHD/W11/Laptop 82XQ0113TX",
+"b": "Lenovo",
+"p": 29999.0,
+"o": null,
+"i": "ASSET_MMS_176107927"
+},
+{
+"c": "Laptop",
+"n": "CASPER Nirvana S100.1342-BE00P-G-F/Core i5-13420H/16 GB RAM/500 GB SSD/16\"/W11 Laptop",
+"b": "Casper",
+"p": 42999.0,
+"o": 45999.0,
+"i": "ASSET_MMS_152389314"
+},
+{
+"c": "Laptop",
+"n": "LENOVO LOQ/ AMD Ryzen 7 7445HS İşlemci/ 16 GB Ram/ 512 GB SSD/ RTX 3050 Ekran Kartı/ 15.6\"/ W11/ Gaming Laptop 83DX00FWTR",
+"b": "Lenovo",
+"p": 67999.0,
+"o": null,
+"i": "ASSET_MMS_182551095"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A08 LTE 4/128GB Akıllı Telefon Gümüş",
+"b": "Samsung",
+"p": 12499.0,
+"o": null,
+"i": "ASSET_MMS_184636276"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A17 5G 8/256GB Akıllı Telefon Mavi",
+"b": "Samsung",
+"p": 21999.0,
+"o": null,
+"i": "ASSET_MMS_160682684"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A08 LTE 4/128GB Akıllı Telefon Lacivert",
+"b": "Samsung",
+"p": 12499.0,
+"o": null,
+"i": "ASSET_MMS_184636418"
+},
+{
+"c": "Telefon",
+"n": "XIAOMI Note 17 Pro 5G 8/256G Akıllı Telefon Gök Mavisi",
+"b": "Xiaomi",
+"p": 36999.0,
+"o": null,
+"i": "ASSET_MMS_184614911"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A17 5G 8/256GB Akıllı Telefon Gri",
+"b": "Samsung",
+"p": 21999.0,
+"o": null,
+"i": "ASSET_MMS_160682627"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 15 128 GB Akıllı Telefon Mavi MTP43TU/A",
+"b": "Apple",
+"p": 55779.0,
+"o": null,
+"i": "ASSET_MMS_120121342"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy S26 FE 5G 8/256GB Akıllı Telefon Grafit Gri",
+"b": "Samsung",
+"p": 46999.0,
+"o": null,
+"i": "ASSET_MMS_183930385"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 Pro Max 256 GB Akıllı Telefon Kozmik Turuncu MFYN4TU/A",
+"b": "Apple",
+"p": 112999.0,
+"o": null,
+"i": "ASSET_MMS_161684648"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 15 128 GB Akıllı Telefon Siyah MTP03TU/A",
+"b": "Apple",
+"p": 55779.0,
+"o": null,
+"i": "ASSET_MMS_120111127"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A37 8/256GB Akıllı Telefon Antrasit",
+"b": "Samsung",
+"p": 26999.0,
+"o": null,
+"i": "ASSET_MMS_174068917"
+},
+{
+"c": "Telefon",
+"n": "SAMSUNG Galaxy A27 5G 8/256GB Akıllı Telefon Siyah",
+"b": "Samsung",
+"p": 23999.0,
+"o": 25999.0,
+"i": "ASSET_MMS_180128066"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11 8GB/128GB Tablet Silver",
+"b": "Samsung",
+"p": 7999.0,
+"o": null,
+"i": "ASSET_MMS_188464468"
+},
+{
+"c": "Tablet",
+"n": "APPLE iPad (A16) Wi-Fi 128 GB Tablet Gümüş MD3Y4TU/A",
+"b": "Apple",
+"p": 27999.0,
+"o": null,
+"i": "ASSET_MMS_151145145"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab S10FE 10.9 8/128GB Tam Dokunmatik Tablet Mavi SM-X520NLBRTUR",
+"b": "Samsung",
+"p": 24999.0,
+"o": null,
+"i": "ASSET_MMS_189742739"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11 4/64GB Tam Dokunmatik Tablet Gri",
+"b": "Samsung",
+"p": 6499.0,
+"o": null,
+"i": "ASSET_MMS_179955616"
+},
+{
+"c": "Tablet",
+"n": "LENOVO Idea Tab 8/128 GB 11\" 2.5K 500nits 90Hz Tablet+Kalem+Kılıf ZAFR0025TR",
+"b": "Lenovo",
+"p": 13499.0,
+"o": null,
+"i": "ASSET_MMS_161468668"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11+ 8/256 GB Tablet Gri",
+"b": "Samsung",
+"p": 13999.0,
+"o": null,
+"i": "ASSET_MMS_179955040"
+},
+{
+"c": "Tablet",
+"n": "HUAWEI Yeni Matepad 11.5 inç 2025 8/256GB + Klavye Tablet Mor",
+"b": "Huawei",
+"p": 26999.0,
+"o": null,
+"i": "ASSET_MMS_160245398"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11+ 6/128GB GB Tablet Gri",
+"b": "Samsung",
+"p": 10299.0,
+"o": null,
+"i": "ASSET_MMS_189671911"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11 4/64GB Tam Dokunmatik Tablet Gümüş",
+"b": "Samsung",
+"p": 6499.0,
+"o": null,
+"i": "ASSET_MMS_179956204"
+},
+{
+"c": "Tablet",
+"n": "CASPER PAD M10 Pro 12.2\" Tablet + Kalem & Klavyeli Kılıf",
+"b": "Casper",
+"p": 17999.0,
+"o": null,
+"i": "ASSET_MMS_174184807"
+},
+{
+"c": "Tablet",
+"n": "HONOR PAD X8B/ 2.4GHZ/ 4GB/ 128GB/ 11\"/ Android Tablet",
+"b": "Honor",
+"p": 8499.0,
+"o": null,
+"i": "ASSET_MMS_172208134"
+},
+{
+"c": "Tablet",
+"n": "LENOVO Tab One 8.7 inç 4/128 GB Tablet+Kılıf ZAF00214TR",
+"b": "Lenovo",
+"p": 5999.0,
+"o": null,
+"i": "ASSET_MMS_162849969"
+},
+{
+"c": "Tablet",
+"n": "APPLE iPad (A16) Wi-Fi 128 GB Tablet Pembe MD4E4TU/A",
+"b": "Apple",
+"p": 27999.0,
+"o": null,
+"i": "ASSET_MMS_151147735"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11+ 8/256 GB Tablet Gümüş",
+"b": "Samsung",
+"p": 13999.0,
+"o": null,
+"i": "ASSET_MMS_179953802"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11+ 6/128GB GB Tablet Gümüş",
+"b": "Samsung",
+"p": 10299.0,
+"o": null,
+"i": "ASSET_MMS_189672005"
+},
+{
+"c": "Tablet",
+"n": "LENOVO Idea Tab Plus 8/256GB 12.1 inç Tablet+Kalem+Klavye ZAG70609TR",
+"b": "Lenovo",
+"p": 23999.0,
+"o": null,
+"i": "ASSET_MMS_166288369"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab A11 8GB/ 128GB Tablet Gri",
+"b": "Samsung",
+"p": 8999.0,
+"o": null,
+"i": "ASSET_MMS_189386456"
+},
+{
+"c": "Tablet",
+"n": "HUAWEI Yeni Matepad 11.5 inç 2025 8/128 GB Tablet Uzay Grisi",
+"b": "Huawei",
+"p": 14999.0,
+"o": null,
+"i": "ASSET_MMS_160108968"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab S10 Lite 8/256 GB Tablet Mercan",
+"b": "Samsung",
+"p": 21999.0,
+"o": null,
+"i": "ASSET_MMS_179956738"
+},
+{
+"c": "Tablet",
+"n": "CASPER PAD M10 Pen 8/128 GB Tablet + Kalem & Kılıf",
+"b": "Casper",
+"p": 14999.0,
+"o": null,
+"i": "ASSET_MMS_174193205"
+},
+{
+"c": "Tablet",
+"n": "LENOVO Tab 10.1 inç 4/128GB WUXGA Tablet + Kılıf ZAEH0039TR",
+"b": "Lenovo",
+"p": 8499.0,
+"o": null,
+"i": "ASSET_MMS_149860847"
+},
+{
+"c": "Tablet",
+"n": "SAMSUNG Galaxy Tab S10 Lite 6/128 GB Tablet Mercan",
+"b": "Samsung",
+"p": 18499.0,
+"o": null,
+"i": "ASSET_MMS_179956810"
+},
+{
+"c": "Tablet",
+"n": "HUAWEI Yeni Matepad 12X 2025 12/256 GB Bundle Klavye + Kalem Tablet Yeşil",
+"b": "Huawei",
+"p": 36999.0,
+"o": null,
+"i": "ASSET_MMS_188688424"
+},
+{
+"c": "Tablet",
+"n": "HUAWEI Matepad SE 11 8/128 GB Tablet Uzay Grisi",
+"b": "Huawei",
+"p": 11999.0,
+"o": null,
+"i": "ASSET_MMS_173957259"
+},
+{
+"c": "Televizyon",
+"n": "LG 65QNED70B6C 65 inç 165 Ekran Uydu Alıcılı Smart 4K AI Sihirli Kumanda 60Hz VRR webOS26 AI QNED MiniLED TV",
+"b": "LG",
+"p": 50999.0,
+"o": null,
+"i": "ASSET_MMS_179388244"
+},
+{
+"c": "Televizyon",
+"n": "PEAQ 43A7000 43 inç 108 Ekran Smart TV – Android İşletim Sistemli, Dahili Uydu Alıcılı Full HD LED TV",
+"b": "Peaq",
+"p": 11999.0,
+"o": null,
+"i": "ASSET_MMS_178708661"
+},
+{
+"c": "Televizyon",
+"n": "SAMSUNG UE65M70HAUXTK 65 inç 165 Ekran Uydu Alıcılı 4K Smart Mini LED TV (2026)",
+"b": "Samsung",
+"p": 55499.0,
+"o": null,
+"i": "ASSET_MMS_179355126"
+},
+{
+"c": "Televizyon",
+"n": "GRUNDIG 55 GQ 750A 55 inç 139 Ekran Uydu Alıcılı Google TV Smart 4K Ultra HD QLED TV",
+"b": "Grundig",
+"p": 28999.0,
+"o": null,
+"i": "ASSET_MMS_166777851"
+},
+{
+"c": "Televizyon",
+"n": "GRUNDIG 65 GQ 750A 65 inç 165 Ekran Uydu Alıcılı Google TV Smart 4K Ultra HD QLED TV",
+"b": "Grundig",
+"p": 37999.0,
+"o": null,
+"i": "ASSET_MMS_165994877"
+},
+{
+"c": "Televizyon",
+"n": "LG 65NU900B6LA 65 inç 165 Ekran Uydu Alıcılı Smart 4K AI Sihirli Kumanda 60Hz VRR webOS26 AI NANO UHD TV",
+"b": "LG",
+"p": 48599.0,
+"o": null,
+"i": "ASSET_MMS_179383486"
+},
+{
+"c": "Televizyon",
+"n": "GRUNDIG 50 GQ 750A 50 inç 126 Ekran Uydu Alıcılı Google TV Smart 4K Ultra HD QLED TV",
+"b": "Grundig",
+"p": 26999.0,
+"o": null,
+"i": "ASSET_MMS_166734471"
+},
+{
+"c": "Televizyon",
+"n": "SAMSUNG UE75M70HAUXTK 75 inç 190 Ekran Uydu Alıcılı Mini LED M70H 4K Samsung Vision AI Smart TV (2026)",
+"b": "Samsung",
+"p": 66699.0,
+"o": null,
+"i": "ASSET_MMS_178527573"
+},
+{
+"c": "Televizyon",
+"n": "GRUNDIG 75 GQ 750A 75 inç 189 Ekran Uydu Alıcılı Google TV Smart 4K Ultra HD QLED TV",
+"b": "Grundig",
+"p": 42999.0,
+"o": null,
+"i": "ASSET_MMS_165383748"
+},
+{
+"c": "Monitor",
+"n": "MSI 27 MAG 274F 27 inç 200Hz 0.5 Ms Full HD Flat Rapid IPS Gaming Monitör",
+"b": "MSI",
+"p": 6299.0,
+"o": 6399.0,
+"i": "ASSET_MMS_157627344"
+},
+{
+"c": "Monitor",
+"n": "MSI Pro MP271 E14A 27 inç 144 hz 1 ms (MPRT) Flat FHD IPS Freesync Monitör",
+"b": "MSI",
+"p": 5599.0,
+"o": null,
+"i": "ASSET_MMS_182968173"
+},
+{
+"c": "Monitor",
+"n": "LENOVO L24-4C 24 inç 1 ms 144 hz Full HD IPS Monitör Gri 67DDKAC6TK",
+"b": "Lenovo",
+"p": 4699.0,
+"o": 4899.0,
+"i": "ASSET_MMS_178838660"
+},
+{
+"c": "Monitor",
+"n": "RAMPAGE Crimson CR25R180 25'' 200Hz 0.5ms CSOT FAST IPS FHD Freesync/G-Sync PC Flat Oyuncu Monitörü",
+"b": "Rampage",
+"p": 4999.0,
+"o": null,
+"i": "ASSET_MMS_147696031"
+},
+{
+"c": "Monitor",
+"n": "SAMSUNG LS25HG402EUXUF Odyssey G4 25 inç 1 ms 300 hz FHD Gaming Monitör",
+"b": "Samsung",
+"p": 7999.0,
+"o": null,
+"i": "ASSET_MMS_180685008"
+},
+{
+"c": "Monitor",
+"n": "SAMSUNG LS27FG530EUXUF G5 27 inç 200 Hz 1 ms IPS QHD Gaming Monitör",
+"b": "Samsung",
+"p": 9299.0,
+"o": null,
+"i": "ASSET_MMS_170708777"
+},
+{
+"c": "Monitor",
+"n": "MSI Pro MP243W E14 1920 x 1080 Flat IPS 144HZ 1MS Adaptive-Sync Monitör Beyaz",
+"b": "MSI",
+"p": 4799.0,
+"o": null,
+"i": "ASSET_MMS_186548919"
+},
+{
+"c": "Monitor",
+"n": "ASUS Tuf Gaming VG27AQ5A 27 inç 210Hz 0.3ms Fast IPS Gaming Monitör Siyah",
+"b": "ASUS",
+"p": 10899.0,
+"o": null,
+"i": "ASSET_MMS_160109233"
+},
+{
+"c": "Monitor",
+"n": "RAMPAGE CR25R300F Crimson 25 inç 300Hz 1 ms CSOT Fast IPS Full HD Freesync/G-Sync PC Flat Gaming Monitör",
+"b": "Rampage",
+"p": 6999.0,
+"o": null,
+"i": "ASSET_MMS_158436241"
+},
+{
+"c": "Monitor",
+"n": "LENOVO Legion 24-10 24 inç 0.5 ms (MPRT) 240 Hz Full HD IPS Monitör 68C4GAC4TK",
+"b": "Lenovo",
+"p": 6999.0,
+"o": null,
+"i": "ASSET_MMS_168002675"
+},
+{
+"c": "Monitor",
+"n": "ASUS Tuf Gaming VG249QM5A 23.8 inç 0.3 ms 240 hz Monitör",
+"b": "ASUS",
+"p": 6899.0,
+"o": null,
+"i": "ASSET_MMS_165045336"
+},
+{
+"c": "Monitor",
+"n": "CASPER Excalibur M.E27FVC-E 27' 1 ms 300 Hz Full HD Fast VA Curved Oyuncu Monitörü Siyah",
+"b": "Casper",
+"p": 8499.0,
+"o": null,
+"i": "ASSET_MMS_148333378"
+},
+{
+"c": "Monitor",
+"n": "LENOVO Legion 27-10 27\" Full HD IPS 240Hz 0.5 ms (MPRT) Gaming Monitör 68C5GAC4TK",
+"b": "Lenovo",
+"p": 7999.0,
+"o": null,
+"i": "ASSET_MMS_168115001"
+},
+{
+"c": "Kulaklik",
+"n": "JBL Tune 520BT Kablosuz Kulak Üstü Kulaklık Siyah",
+"b": "JBL",
+"p": 2399.0,
+"o": null,
+"i": "ASSET_MMS_106093714"
+},
+{
+"c": "Kulaklik",
+"n": "APPLE EarPods Kablolu Kulak İçi Kulaklık (Lightning Konnektörü)",
+"b": "Apple",
+"p": 1149.0,
+"o": null,
+"i": "ASSET_MMS_148534679"
+},
+{
+"c": "Kulaklik",
+"n": "JBL Tune 730BT Wireless Kulak Üstü Kulaklık Siyah",
+"b": "JBL",
+"p": 3889.0,
+"o": null,
+"i": "ASSET_MMS_171260577"
+},
+{
+"c": "Kulaklik",
+"n": "HUAWEI Freebuds SE 3 TWS Bluetooth Kulak İçi Kulaklık Seramik Bej",
+"b": "Huawei",
+"p": 1999.0,
+"o": null,
+"i": "ASSET_MMS_148801633"
+},
+{
+"c": "Kulaklik",
+"n": "XIAOMI Redmi Buds 6 Play Bluetooth Kablosuz Kulak İçi Kulaklık Siyah",
+"b": "Xiaomi",
+"p": 799.0,
+"o": null,
+"i": "ASSET_MMS_145516793"
+},
+{
+"c": "Kulaklik",
+"n": "XIAOMI Redmi Buds 8 Active TWS Bluetooth Kulak İçi Kulaklık Siyah",
+"b": "Xiaomi",
+"p": 1249.0,
+"o": null,
+"i": "ASSET_MMS_183463112"
+},
+{
+"c": "Kulaklik",
+"n": "JBL VIBE Beam2 True Wireless Kulak İçi Kulaklık Pembe",
+"b": "JBL",
+"p": 3499.0,
+"o": null,
+"i": "ASSET_MMS_171447329"
+},
+{
+"c": "Kulaklik",
+"n": "HONOR Choice X7e Active TWS Bluetooth Kulak İçi Kulaklık Beyaz",
+"b": "Honor",
+"p": 999.0,
+"o": null,
+"i": "ASSET_MMS_182905890"
+},
+{
+"c": "Kulaklik",
+"n": "HUAWEI FreeBuds SE 4 ANC Bluetooth Kulak İçi Kulaklık Beyaz",
+"b": "Huawei",
+"p": 2499.0,
+"o": null,
+"i": "ASSET_MMS_161249872"
+},
+{
+"c": "Kulaklik",
+"n": "JBL Tune Flex2 NC Bluetooth Kulak İçi Kulaklık Ghost Siyah KI /M",
+"b": "JBL",
+"p": 5149.0,
+"o": null,
+"i": "ASSET_MMS_148074818"
+},
+{
+"c": "Kulaklik",
+"n": "JBL VIBE Beam2 True Wireless Kulak İçi Kulaklık Beyaz",
+"b": "JBL",
+"p": 3499.0,
+"o": null,
+"i": "ASSET_MMS_171447067"
+},
+{
+"c": "Kulaklik",
+"n": "APPLE Airpods Pro 3 Bluetooth Kulak İçi Kulaklık MFHP4TU/A",
+"b": "Apple",
+"p": 14399.0,
+"o": null,
+"i": "ASSET_MMS_162063273"
+},
+{
+"c": "Kulaklik",
+"n": "HUAWEI Freebuds SE 3 TWS Bluetooth Kulak İçi Kulaklık Seramik Siyah",
+"b": "Huawei",
+"p": 1999.0,
+"o": null,
+"i": "ASSET_MMS_148801674"
+},
+{
+"c": "Kulaklik",
+"n": "XIAOMI Redmi Buds 6 Play Bluetooth Kablosuz Kulak İçi Kulaklık Beyaz",
+"b": "Xiaomi",
+"p": 799.0,
+"o": null,
+"i": "ASSET_MMS_145518548"
+},
+{
+"c": "Kulaklik",
+"n": "JBL Tune 530BT Multi Connect Wireless Kulaklık Mavi",
+"b": "JBL",
+"p": 2799.0,
+"o": null,
+"i": "ASSET_MMS_171221977"
+},
+{
+"c": "Kulaklik",
+"n": "PHILIPS TAH4209BL Kablosuz Kulak Üstü Kulaklık Mavi",
+"b": "Philips",
+"p": 1899.0,
+"o": null,
+"i": "ASSET_MMS_188833489"
+},
+{
+"c": "Kulaklik",
+"n": "UGREEN HiTune S3 True Clip Kablosuz Kulak İçi Kulaklık, 30 Saat Çalma Süresi, AI Gürültü Engelleme, Lila, 55430",
+"b": "Ugreen",
+"p": 2899.0,
+"o": null,
+"i": "ASSET_MMS_155132993"
+},
+{
+"c": "Kulaklik",
+"n": "BASEUS D02 Pro Bluetooth Kulak Üstü Kulaklık Beyaz",
+"b": "Baseus",
+"p": 1299.0,
+"o": null,
+"i": "ASSET_MMS_105939043"
+},
+{
+"c": "Kulaklik",
+"n": "CELLULARLINE Music Sound Maxi 3 ANC Katlanabilir Bluetooth Kulak Üstü Kulaklık Toz Pembe",
+"b": "Cellularline",
+"p": 2999.0,
+"o": null,
+"i": "ASSET_MMS_165220499"
+},
+{
+"c": "Kulaklik",
+"n": "XIAOMI Redmi Buds 6 Play Bluetooth Kulak İçi Kulaklık Mavi",
+"b": "Xiaomi",
+"p": 799.0,
+"o": null,
+"i": "ASSET_MMS_170669934"
+},
+{
+"c": "Kulaklik",
+"n": "PHILIPS TAH4209BK Kablosuz Kulak Üstü Kulaklık Siyah",
+"b": "Philips",
+"p": 1899.0,
+"o": null,
+"i": "ASSET_MMS_143903134"
+},
+{
+"c": "Kulaklik",
+"n": "XIAOMI Redmi Buds 8 Active TWS Bluetooth Kulak İçi Kulaklık Mavi",
+"b": "Xiaomi",
+"p": 1249.0,
+"o": null,
+"i": "ASSET_MMS_183463169"
+},
+{
+"c": "Kulaklik",
+"n": "JBL Tune 530BT Multi Connect Wireless Kulaklık Siyah",
+"b": "JBL",
+"p": 2799.0,
+"o": null,
+"i": "ASSET_MMS_171222052"
+},
+{
+"c": "Kulaklik",
+"n": "UGREEN HiTune S3 True Clip Kablosuz Kulak İçi Kulaklık, Siyah, 45785",
+"b": "Ugreen",
+"p": 2899.0,
+"o": null,
+"i": "ASSET_MMS_155132550"
+},
+{
+"c": "Saat",
+"n": "APPLE MJKR4TU/A Watch SE 3 GPS 40 mm Yıldız Işığı Alüminyum Kasa ve Kum Spor Kordon - S/M",
+"b": "Apple",
+"p": 13999.0,
+"o": null,
+"i": "ASSET_MMS_183560224"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch Fit 5 Akıllı Saat Beyaz",
+"b": "Huawei",
+"p": 6999.0,
+"o": 7399.0,
+"i": "ASSET_MMS_175677854"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch Fit 5 Akıllı Saat Siyah",
+"b": "Huawei",
+"p": 6999.0,
+"o": 7399.0,
+"i": "ASSET_MMS_175678160"
+},
+{
+"c": "Saat",
+"n": "XIAOMI Redmi Watch 6 Lite Akıllı Saat Steel Gray",
+"b": "Xiaomi",
+"p": 3799.0,
+"o": null,
+"i": "ASSET_MMS_183891979"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch Fit 5 Akıllı Saat Mor",
+"b": "Huawei",
+"p": 6999.0,
+"o": 7399.0,
+"i": "ASSET_MMS_175677976"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch GT7 Pro 46 mm Akıllı Saat Siyah",
+"b": "Huawei",
+"p": 17999.0,
+"o": null,
+"i": "ASSET_MMS_183783691"
+},
+{
+"c": "Saat",
+"n": "XIAOMI Redmi Watch 6 Akıllı Saat Lite Siyah",
+"b": "Xiaomi",
+"p": 3799.0,
+"o": null,
+"i": "ASSET_MMS_183432688"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch GT7 41 mm Akıllı Saat Pembe",
+"b": "Huawei",
+"p": 12799.0,
+"o": null,
+"i": "ASSET_MMS_183781869"
+},
+{
+"c": "Saat",
+"n": "HONOR Watch x5i Akıllı Saat Beyaz",
+"b": "Honor",
+"p": 2599.0,
+"o": null,
+"i": "ASSET_MMS_175198805"
+},
+{
+"c": "Saat",
+"n": "HONOR Watch x5i Akıllı Saat Siyah",
+"b": "Honor",
+"p": 2599.0,
+"o": null,
+"i": "ASSET_MMS_175199233"
+},
+{
+"c": "Saat",
+"n": "HUAWEI Watch GT7 46 mm Akıllı Saat Siyah",
+"b": "Huawei",
+"p": 13499.0,
+"o": null,
+"i": "ASSET_MMS_183783173"
+},
+{
+"c": "Hoparlor",
+"n": "LG Xboom CK43N 300W Party Hi-Fi Bluetooth Hoparlör Siyah",
+"b": "LG",
+"p": 4999.0,
+"o": null,
+"i": "ASSET_MMS_168919664"
+},
+{
+"c": "Hoparlor",
+"n": "LG xboom Grab by will.i.am | Bluetooth Hoparlör | Kolay Taşınabilirlik ile xboom İmza Sesi",
+"b": "LG",
+"p": 4339.0,
+"o": null,
+"i": "ASSET_MMS_166733936"
+},
+{
+"c": "Hoparlor",
+"n": "ONVO OVPS120F Taşınabilir Bluetooth Hoparlör",
+"b": "Onvo",
+"p": 7497.0,
+"o": 8647.0,
+"i": "ASSET_MMS_170590459"
+},
+{
+"c": "Hoparlor",
+"n": "PEAQ Iconic Vibe 2 - PPA 600-RW Robbie Williams Edition 120W Bluetooth Hoparlör",
+"b": "Peaq",
+"p": 6999.0,
+"o": null,
+"i": "ASSET_MMS_165960635"
+},
+{
+"c": "Hoparlor",
+"n": "KONFTEL Ego 1000mAh Bluetooth/USB/AUX/ LED Panelli Hoparlör Siyah",
+"b": "Konftel",
+"p": 717.0,
+"o": 757.0,
+"i": "ASSET_MMS_145571552"
+},
+{
+"c": "Hoparlor",
+"n": "JBL Charge6, Bluetooth Hoparlör, IP68, Siyah",
+"b": "JBL",
+"p": 10799.0,
+"o": null,
+"i": "ASSET_MMS_153487689"
+},
+{
+"c": "Hoparlor",
+"n": "JBL GRIP Bluetooth Hoparlör Siyah",
+"b": "JBL",
+"p": 4999.0,
+"o": null,
+"i": "ASSET_MMS_164813942"
+},
+{
+"c": "Hoparlor",
+"n": "LG Xboom Stage 501 by will.i.am | Karaoke Master | Bluetooth Hoparlör Siyah",
+"b": "LG",
+"p": 19999.0,
+"o": null,
+"i": "ASSET_MMS_179113022"
+},
+{
+"c": "Hoparlor",
+"n": "LG XBOOM CL65 950W 2.2 Kanal Bluetooth Parti Ses Sistemi",
+"b": "LG",
+"p": 9999.0,
+"o": null,
+"i": "ASSET_MMS_173959896"
+},
+{
+"c": "Hoparlor",
+"n": "JBL GO5, IP67, Bluetooth Hoparlör Kırmızı",
+"b": "JBL",
+"p": 3299.0,
+"o": null,
+"i": "ASSET_MMS_174309727"
+},
+{
+"c": "Hoparlor",
+"n": "JBL Clip 5 Taşınabilir Bluetooth Hoparlör Mavi",
+"b": "JBL",
+"p": 4489.0,
+"o": null,
+"i": "ASSET_MMS_141787213"
+},
+{
+"c": "Hoparlor",
+"n": "JBL Partybox 710 Bluetooth Hoparlör (Party Speaker ) Siyah",
+"b": "JBL",
+"p": 44899.0,
+"o": null,
+"i": "ASSET_MMS_89947512"
+},
+{
+"c": "Klavye",
+"n": "LOGITECH Pebble Keys 2 K380s Multi-Device Bluetooth Klavye Pudra Pembe (Türkçe Tuş Dizimi)",
+"b": "Logitech",
+"p": 1799.0,
+"o": null,
+"i": "ASSET_MMS_166558099"
+},
+{
+"c": "Klavye",
+"n": "LOGITECH MK295 Sessiz Kablosuz Türkçe Q Klavye Mouse Seti - Siyah",
+"b": "Logitech",
+"p": 1699.0,
+"o": null,
+"i": "ASSET_MMS_166598140"
+},
+{
+"c": "Klavye",
+"n": "LOGITECH MK250 Kablosuz Bluetooth Kablosuz Klavye ve Mouse Seti Beyaz",
+"b": "Logitech",
+"p": 1259.0,
+"o": null,
+"i": "ASSET_MMS_160527031"
+},
+{
+"c": "Klavye",
+"n": "LOGITECH K120 USB Kablolu Türkçe Q Klavye - Siyah",
+"b": "Logitech",
+"p": 499.0,
+"o": null,
+"i": "ASSET_MMS_56417620"
+},
+{
+"c": "Klavye",
+"n": "EVEREST KM-6284 Whisker Renkli Tuşlu Kablosuz Q Klavye + Mouse Set Bej",
+"b": "Everest",
+"p": 1399.0,
+"o": null,
+"i": "ASSET_MMS_134978135"
+},
+{
+"c": "Klavye",
+"n": "HAVIT KB920L Plus-Tur RGB Mekanik Gaming Klavye Beyaz",
+"b": "Havit",
+"p": 2299.0,
+"o": null,
+"i": "ASSET_MMS_186759755"
+},
+{
+"c": "Klavye",
+"n": "DEXIM DKB0001 Prime Bluetooth Kablosuz Klavye Beyaz",
+"b": "Dexim",
+"p": 377.0,
+"o": 397.0,
+"i": "ASSET_MMS_81439723"
+},
+{
+"c": "Klavye",
+"n": "HAVIT KB920L Plus-Tur RGB Mekanik Gaming Klavye Siyah",
+"b": "Havit",
+"p": 2299.0,
+"o": null,
+"i": "ASSET_MMS_186766976"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Gamer V Retro Konsol 220 Oyun Gri Mor",
+"b": "MyArcade",
+"p": 1489.0,
+"o": 1699.0,
+"i": "ASSET_MMS_148069979"
+},
+{
+"c": "Konsol",
+"n": "SONY Playstation 5 Digital E Chassis/Emae Oyun Konsolu",
+"b": "Sony",
+"p": 57999.0,
+"o": null,
+"i": "ASSET_MMS_166412366"
+},
+{
+"c": "Konsol",
+"n": "SONY Playstation Portal Siyah",
+"b": "Sony",
+"p": 23999.0,
+"o": null,
+"i": "ASSET_MMS_164415780"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Gamestation Dataeast Jaleco Retro Konsol Siyah",
+"b": "MyArcade",
+"p": 4497.0,
+"o": 4747.0,
+"i": "ASSET_MMS_148067785"
+},
+{
+"c": "Konsol",
+"n": "SONY DS/PS5 Standart PS5 Konsol",
+"b": "Sony",
+"p": 66999.0,
+"o": null,
+"i": "ASSET_MMS_168122989"
+},
+{
+"c": "Konsol",
+"n": "NINTENDO Switch 2 Konsol Legend Of Zelda 40TH Anniversary Paketi",
+"b": "Nintendo",
+"p": 54999.0,
+"o": null,
+"i": "ASSET_MMS_188464986"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Pixel Player Atari Portable Retro Oyun Konsolu 308 Oyun",
+"b": "MyArcade",
+"p": 2447.0,
+"o": 2579.0,
+"i": "ASSET_MMS_155805417"
+},
+{
+"c": "Konsol",
+"n": "SONY Playstation 5 Digital/Wolverine Bundle Konsol",
+"b": "Sony",
+"p": 61999.0,
+"o": null,
+"i": "ASSET_MMS_183631015"
+},
+{
+"c": "Konsol",
+"n": "NINTENDO Switch 2 Konsol Mavi Kırmızı",
+"b": "Nintendo",
+"p": 45999.0,
+"o": null,
+"i": "ASSET_MMS_164371869"
+},
+{
+"c": "Konsol",
+"n": "SONY Playstation Portal Remote Oyun Konsolu Beyaz",
+"b": "Sony",
+"p": 17849.0,
+"o": 23999.0,
+"i": "ASSET_MMS_139759078"
+},
+{
+"c": "Konsol",
+"n": "NINTENDO Switch Oled Konsol Kırmızı Mavi",
+"b": "Nintendo",
+"p": 34999.0,
+"o": null,
+"i": "ASSET_MMS_141636147"
+},
+{
+"c": "Konsol",
+"n": "NINTENDO Switch 2 Konsol Pokemon Pokopia Paketi",
+"b": "Nintendo",
+"p": 52999.0,
+"o": null,
+"i": "ASSET_MMS_180399621"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Gamer V Retro Konsol 300 Oyun Gri",
+"b": "MyArcade",
+"p": 1997.0,
+"o": 2199.0,
+"i": "ASSET_MMS_155909144"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Street Fighter II Champ Retro Konsol Gri",
+"b": "MyArcade",
+"p": 5597.0,
+"o": 5897.0,
+"i": "ASSET_MMS_148121453"
+},
+{
+"c": "Konsol",
+"n": "NINTENDO Switch 2 Konsol Sports Resort + 3 Ay Nso Paketi El Konsolu",
+"b": "Nintendo",
+"p": 52999.0,
+"o": null,
+"i": "ASSET_MMS_185205857"
+},
+{
+"c": "Konsol",
+"n": "MYARCADE Atari Retro Konsol 100 Oyun",
+"b": "MyArcade",
+"p": 3247.0,
+"o": 3397.0,
+"i": "ASSET_MMS_148123700"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK QREVO 2 Pro Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 44999.0,
+"o": null,
+"i": "ASSET_MMS_181121185"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK S8 Pro Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 14999.0,
+"o": null,
+"i": "ASSET_MMS_153805803"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK Qrevo L Pro İstasyonlu Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 37999.0,
+"o": null,
+"i": "ASSET_MMS_174729076"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK S9 Plus Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 24999.0,
+"o": null,
+"i": "ASSET_MMS_176591073"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK S9 Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 17999.0,
+"o": null,
+"i": "ASSET_MMS_176590771"
+},
+{
+"c": "Supurge",
+"n": "DREAME F10 Robot Süpürge Beyaz",
+"b": "Dreame",
+"p": 14999.0,
+"o": null,
+"i": "ASSET_MMS_167525392"
+},
+{
+"c": "Supurge",
+"n": "DYSON Spot+Scrub™ AI Islak ve Kuru Robot Süpürge",
+"b": "Dyson",
+"p": 39999.0,
+"o": null,
+"i": "ASSET_MMS_170536744"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK S8 Pro Plus Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 22999.0,
+"o": null,
+"i": "ASSET_MMS_155420735"
+},
+{
+"c": "Supurge",
+"n": "DREAME L40 Ultra CE Robot Süpürge Beyaz",
+"b": "Dreame",
+"p": 34999.0,
+"o": null,
+"i": "ASSET_MMS_189039624"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK Qrevo C Pro İstasyonlu Robot Süpürge Beyaz",
+"b": "Roborock",
+"p": 39999.0,
+"o": null,
+"i": "ASSET_MMS_170570416"
+},
+{
+"c": "Supurge",
+"n": "ROBOROCK Saros 20 Robot Süpürge Siyah",
+"b": "Roborock",
+"p": 74999.0,
+"o": null,
+"i": "ASSET_MMS_174779847"
+},
+{
+"c": "Supurge",
+"n": "DREAME L40 Plus Robot Süpürge",
+"b": "Dreame",
+"p": 24999.0,
+"o": null,
+"i": "ASSET_MMS_174194193"
+},
+{
+"c": "Kahve",
+"n": "PHILIPS EP5544/50 Tam Otomatik Espresso Makinesi Gri Siyah",
+"b": "Philips",
+"p": 22999.0,
+"o": null,
+"i": "ASSET_MMS_188460203"
+},
+{
+"c": "Kahve",
+"n": "DELONGHI Magnifica Plus ECAM320.70.TB Tam Otomatik Kahve Makinesi",
+"b": "DeLonghi",
+"p": 29999.0,
+"o": null,
+"i": "ASSET_MMS_146916100"
+},
+{
+"c": "Kahve",
+"n": "ARZUM OK004 Okka Minio Otomatik Türk Kahve Makinesi Bakır",
+"b": "Arzum",
+"p": 1869.0,
+"o": null,
+"i": "ASSET_MMS_150022053"
+},
+{
+"c": "Kahve",
+"n": "PHILIPS LatteGo EP3347/90 Tam Otomatik Espresso Makinesi",
+"b": "Philips",
+"p": 18099.0,
+"o": null,
+"i": "ASSET_MMS_147380889"
+},
+{
+"c": "Kahve",
+"n": "GRUNDIG TCM 7061 D 1100W İkili Çelik Türk Kahve Makinesi Siyah",
+"b": "Grundig",
+"p": 9499.0,
+"o": null,
+"i": "ASSET_MMS_135299644"
+},
+{
+"c": "Kahve",
+"n": "PHILIPS 5000 Serisi Türk Kahve Makinesi HDA150/61 Siyah Gümüş",
+"b": "Philips",
+"p": 4199.0,
+"o": null,
+"i": "ASSET_MMS_134715875"
+},
+{
+"c": "Kahve",
+"n": "DELONGHI Magnifica Evo ECAM290.85.SBB Tam Otomatik Espresso Makinesi",
+"b": "DeLonghi",
+"p": 25999.0,
+"o": null,
+"i": "ASSET_MMS_175227550"
+},
+{
+"c": "Kahve",
+"n": "GRUNDIG KSM 6430 Delisia Coffee Yarı Otomatik Kapsüllü Süt Hazneli Espresso Makinesi",
+"b": "Grundig",
+"p": 9999.0,
+"o": null,
+"i": "ASSET_MMS_143764579"
+},
+{
+"c": "Kahve",
+"n": "NESPRESSO F541 Kahve Köşesi Seti Beyaz",
+"b": "Nespresso",
+"p": 24999.0,
+"o": null,
+"i": "ASSET_MMS_182560583"
+},
+{
+"c": "Kahve",
+"n": "GRUNDIG KVA 7230 Delisia Coffee Entegre Süt Hazneli Tam Otomatik Espresso Makinesi",
+"b": "Grundig",
+"p": 19999.0,
+"o": null,
+"i": "ASSET_MMS_137559375"
+},
+{
+"c": "Kahve",
+"n": "PHILIPS 8000 Serisi LatteGo Pro Café Aromis Kahve Makinesi, Evde Kafe Kalitesi, BrewExtract, 54 farklı Sıcak ve Soğuk İçecek, EP8757/20",
+"b": "Philips",
+"p": 44299.0,
+"o": null,
+"i": "ASSET_MMS_167404315"
+},
+{
+"c": "Kamera",
+"n": "KODAK Pixpro C1 Dijital Fotoğraf Makinesi Retro Siyah",
+"b": "Kodak",
+"p": 7999.0,
+"o": null,
+"i": "ASSET_MMS_166566552"
+},
+{
+"c": "Kamera",
+"n": "YASHICA City Tank Dijital Fotoğraf Makinesi Pembe",
+"b": "Yashica",
+"p": 5999.0,
+"o": 6999.0,
+"i": "ASSET_MMS_175005896"
+},
+{
+"c": "Kamera",
+"n": "BOOD Anında Baskı Çocuk Fotoğraf Makinesi Pembe",
+"b": "Bood",
+"p": 1799.0,
+"o": null,
+"i": "ASSET_MMS_175438979"
+},
+{
+"c": "Kamera",
+"n": "AGFAPHOTO Realishot DC5500 Fotoğraf Makinesi Siyah",
+"b": "AgfaPhoto",
+"p": 3299.0,
+"o": 4247.0,
+"i": "ASSET_MMS_167414499"
+},
+{
+"c": "Kamera",
+"n": "YASHICA City Tank Bronz Dijital Fotoğraf Makinesi Siyah",
+"b": "Yashica",
+"p": 5999.0,
+"o": 6999.0,
+"i": "ASSET_MMS_175006200"
+},
+{
+"c": "Kamera",
+"n": "CANON D.Cam IXUS 285 HS A BK Dijital Fotoğraf Makinesi",
+"b": "Canon",
+"p": 29399.0,
+"o": null,
+"i": "ASSET_MMS_176126196"
+},
+{
+"c": "Kamera",
+"n": "SJCAM ZV200 Dijital Fotoğraf Makinesi Siyah",
+"b": "SJCAM",
+"p": 9899.0,
+"o": null,
+"i": "ASSET_MMS_189903170"
+},
+{
+"c": "Kamera",
+"n": "FUJIFILM Wide 400 Anlık Fotoğraf Makinesi Yeşil",
+"b": "Fujifilm",
+"p": 9999.0,
+"o": null,
+"i": "ASSET_MMS_145823027"
+},
+{
+"c": "Kamera",
+"n": "YASHICA Digipix 100 Dijital Fotoğraf Makinesi Gümüş",
+"b": "Yashica",
+"p": 3999.0,
+"o": 5939.0,
+"i": "ASSET_MMS_178114726"
+},
+{
+"c": "Kamera",
+"n": "KODAK Pixpro C1 Dijital Fotoğraf Makinesi Retro Kahve",
+"b": "Kodak",
+"p": 7999.0,
+"o": null,
+"i": "ASSET_MMS_166565492"
+},
+{
+"c": "Kamera",
+"n": "BOOD Anında Baskı Çocuk Fotoğraf Makinesi Mavi",
+"b": "Bood",
+"p": 1597.0,
+"o": 1697.0,
+"i": "ASSET_MMS_175438791"
+},
+{
+"c": "Mouse",
+"n": "HAVIT MS1037CM Oyuncu Mouse Ve Mouse Pad Beyaz",
+"b": "Havit",
+"p": 699.0,
+"o": null,
+"i": "ASSET_MMS_157344076"
+},
+{
+"c": "Mouse",
+"n": "LOGITECH G G305 LIGHTSPEED 12000 DPI Kablosuz Oyuncu Mouse - Siyah",
+"b": "Logitech",
+"p": 2559.0,
+"o": null,
+"i": "ASSET_MMS_166558066"
+},
+{
+"c": "Mouse",
+"n": "LOGITECH G G305 Lightspeed 12000 DPI Kablosuz Oyuncu Mouse Beyaz",
+"b": "Logitech",
+"p": 2559.0,
+"o": null,
+"i": "ASSET_MMS_166560551"
+},
+{
+"c": "Mouse",
+"n": "STEELSERIES Rival 3 Gen 2 Oyuncu Mouse Beyaz",
+"b": "SteelSeries",
+"p": 1199.0,
+"o": 1249.0,
+"i": "ASSET_MMS_157549287"
+},
+{
+"c": "Mouse",
+"n": "STEELSERIES Rival 3 Wireless Gen 2 Kablosuz Oyuncu Mouse Beyaz",
+"b": "SteelSeries",
+"p": 1899.0,
+"o": null,
+"i": "ASSET_MMS_157497225"
+},
+{
+"c": "Mouse",
+"n": "HAVIT KB887CM Combo RGB Oyuncu Paketi Siyah",
+"b": "Havit",
+"p": 1999.0,
+"o": null,
+"i": "ASSET_MMS_157176117"
+},
+{
+"c": "Mouse",
+"n": "HYPERX Pulsefire Fuse Kablosuz Oyuncu Mouse Siyah",
+"b": "HyperX",
+"p": 2699.0,
+"o": null,
+"i": "ASSET_MMS_158593595"
+},
+{
+"c": "Mouse",
+"n": "LOGITECH G Pro X3 Superstrike Kablosuz Oyuncu Mouse Siyah",
+"b": "Logitech",
+"p": 12499.0,
+"o": null,
+"i": "ASSET_MMS_184357916"
+},
+{
+"c": "Mouse",
+"n": "STEELSERIES CS2 Dragon Lore Counter-Strike Wireless Oyuncu Mouse Yeşil",
+"b": "SteelSeries",
+"p": 7449.0,
+"o": null,
+"i": "ASSET_MMS_157571501"
+},
+{
+"c": "Mouse",
+"n": "LOGITECH G Pro X Superlight 2 Dex Kablosuz Oyuncu Mouse Siyah",
+"b": "Logitech",
+"p": 7249.0,
+"o": null,
+"i": "ASSET_MMS_144818964"
+},
+{
+"c": "Mouse",
+"n": "ASUS Rog Keris II Wireless Ace 42000 DPI 750 IPS Optik Sensör Aura Kablosuz Oyuncu Mouse",
+"b": "ASUS",
+"p": 6499.0,
+"o": null,
+"i": "ASSET_MMS_151815702"
+},
+{
+"c": "Mouse",
+"n": "STEELSERIES Rival 3 Wireless Gen 2 Kablosuz Oyuncu Mouse Lavender",
+"b": "SteelSeries",
+"p": 1899.0,
+"o": null,
+"i": "ASSET_MMS_157496719"
+},
+{
+"c": "Laptop",
+"n": "APPLE MHFC4TU/A/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/512GB SSD/13\"/Gümüş",
+"b": "Apple",
+"p": 49999.0,
+"o": null,
+"i": "ASSET_MMS_172344401"
+},
+{
+"c": "Laptop",
+"n": "APPLE Z1ML001PL/MacBook Pro/Apple M5 Pro İşlemci(15 Çekirdek CPU-16 Çekirdek GPU)/24 GB RAM/1TB SSD/14.2\"/96Watt Adaptör/Space Black",
+"b": "Apple",
+"p": 163999.0,
+"o": null,
+"i": "ASSET_MMS_185161263"
+},
+{
+"c": "Laptop",
+"n": "APPLE MHFH4TU/A/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/256GB SSD/13\"/Pastel Pembe",
+"b": "Apple",
+"p": 45999.0,
+"o": null,
+"i": "ASSET_MMS_172344271"
+},
+{
+"c": "Laptop",
+"n": "APPLE MDHA4TU/A/MacBook Air/Apple M5 İşlemci(10 Çekirdek CPU-8 Çekirdek GPU)/16GB RAM/512GB SSD/13.6\"/Yıldız Işığı",
+"b": "Apple",
+"p": 84999.0,
+"o": null,
+"i": "ASSET_MMS_172288032"
+},
+{
+"c": "Laptop",
+"n": "APPLE MDH74TU/A/MacBook Air/Apple M5 İşlemci(10 Çekirdek CPU-8 Çekirdek GPU)/16GB RAM/512GB SSD/13.6\"/Gümüş",
+"b": "Apple",
+"p": 84999.0,
+"o": null,
+"i": "ASSET_MMS_172285210"
+},
+{
+"c": "Laptop",
+"n": "APPLE MGEA4TU/A/MacBook Pro/Apple M5 Pro İşlemci(18 Çekirdek CPU-20 Çekirdek GPU)/24GB RAM/1TB SSD/16\"/Uzay Siyahı",
+"b": "Apple",
+"p": 199999.0,
+"o": null,
+"i": "ASSET_MMS_172296665"
+},
+{
+"c": "Laptop",
+"n": "APPLE MHFG4TU/A/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/512GB SSD/13\"/Indigo",
+"b": "Apple",
+"p": 49999.0,
+"o": null,
+"i": "ASSET_MMS_172344443"
+},
+{
+"c": "Laptop",
+"n": "APPLE MHFJ4TU/A/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/512GB SSD/13\"/Blush",
+"b": "Apple",
+"p": 49999.0,
+"o": null,
+"i": "ASSET_MMS_172344496"
+},
+{
+"c": "Laptop",
+"n": "APPLE Z1KJ000N9/MacBook Pro/Apple M5 İşlemci(10 Çekirdek CPU-10 Çekirdek GPU)/16GB RAM/1TB SSD/14.2\"/96Watt Adaptör/Space Black",
+"b": "Apple",
+"p": 124999.0,
+"o": null,
+"i": "ASSET_MMS_185161217"
+},
+{
+"c": "Laptop",
+"n": "APPLE Z1TV0006K/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/512GB SSD/13\"/Eng/Blush",
+"b": "Apple",
+"p": 49999.0,
+"o": null,
+"i": "ASSET_MMS_186139468"
+},
+{
+"c": "Laptop",
+"n": "APPLE MHFF4TU/A/MacBook Neo/Apple A18 Pro İşlemci(6 Çekirdek CPU-5 Çekirdek GPU)/8GB RAM/256GB SSD/13\"/Indigo",
+"b": "Apple",
+"p": 45999.0,
+"o": null,
+"i": "ASSET_MMS_172344203"
+},
+{
+"c": "Laptop",
+"n": "ASUS Tuf FX610JH-TU014W/Intel Core i5-14450HX İşlemci/16 GB RAM/512 GB SSD/RTX 5050/16\"/W11 Gaming Laptop",
+"b": "ASUS",
+"p": 80999.0,
+"o": null,
+"i": "ASSET_MMS_185166332"
+},
+{
+"c": "Laptop",
+"n": "ASUS Tuf F16 FX607VJB-RL107W/Intel Core 5 210H/8 GB RAM/512 GB SSD/RTX 3050/16\"/W11 Gaming Laptop",
+"b": "ASUS",
+"p": 64999.0,
+"o": null,
+"i": "ASSET_MMS_172938804"
+},
+{
+"c": "Laptop",
+"n": "CASPER G870.1362-AEJ0A-C / Intel Core i7 13620H işlemci/ 12GB Ram/ 480GB SSD/ RTX3050 Ekran Kartı/ 15.6\"/ W11 Excalibur Gaming Laptop",
+"b": "Casper",
+"p": 55999.0,
+"o": null,
+"i": "ASSET_MMS_170117499"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 256 GB Akıllı Telefon Siyah MG6J4TU/A",
+"b": "Apple",
+"p": 87299.0,
+"o": null,
+"i": "ASSET_MMS_161685725"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 256 GB Akıllı Telefon Sis Mavisi MG6L4TU/A",
+"b": "Apple",
+"p": 87299.0,
+"o": null,
+"i": "ASSET_MMS_161686349"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 256 GB Akıllı Telefon Beyaz MG6K4TU/A",
+"b": "Apple",
+"p": 87299.0,
+"o": null,
+"i": "ASSET_MMS_161686207"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 512 GB Akıllı Telefon Lavanta MG6U4TU/A",
+"b": "Apple",
+"p": 95659.0,
+"o": 97899.0,
+"i": "ASSET_MMS_161687923"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 256 GB Akıllı Telefon Lavanta MG6M4TU/A",
+"b": "Apple",
+"p": 87299.0,
+"o": null,
+"i": "ASSET_MMS_161686814"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 512 GB Akıllı Telefon Siyah MG6P4TU/A",
+"b": "Apple",
+"p": 95659.0,
+"o": 97899.0,
+"i": "ASSET_MMS_161686075"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 512 GB Akıllı Telefon Adaçayı MG6V4TU/A",
+"b": "Apple",
+"p": 95659.0,
+"o": 97899.0,
+"i": "ASSET_MMS_161688317"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 512 GB Akıllı Telefon Sis Mavisi MG6T4TU/A",
+"b": "Apple",
+"p": 95659.0,
+"o": 97899.0,
+"i": "ASSET_MMS_161686466"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 512 GB Akıllı Telefon Beyaz MG6Q4TU/A",
+"b": "Apple",
+"p": 95659.0,
+"o": 97899.0,
+"i": "ASSET_MMS_161693256"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 256 GB Akıllı Telefon Adaçayı MG6N4TU/A",
+"b": "Apple",
+"p": 87299.0,
+"o": null,
+"i": "ASSET_MMS_161688196"
+},
+{
+"c": "Telefon",
+"n": "APPLE iPhone 17 Pro 512 GB Akıllı Telefon Kozmik Turuncu MG8M4TU/A",
+"b": "Apple",
+"p": 112999.0,
+"o": null,
+"i": "ASSET_MMS_161684006"
+}
+]

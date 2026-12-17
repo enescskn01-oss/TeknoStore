@@ -1,0 +1,16 @@
+@model Order
+<div class="panel"><p class="mb-1"><strong>Tarih:</strong> @Model.CreatedAt.ToString("dd.MM.yyyy HH:mm")</p>
+<p class="mb-1"><strong>Durum:</strong> @Format.Status(Model.Status)</p>
+<p class="mb-1"><strong>Teslimat:</strong> @Model.FullName, @Model.Phone, @Model.Address, @Model.City</p>
+<p><strong>Ödeme:</strong> **** @Model.CardLast4 (@Model.PaymentReference)</p>
+<table class="table">
+    <thead><tr><th>Ürün</th><th>Adet</th><th>Birim fiyat</th><th>Tutar</th></tr></thead>
+    <tbody>
+        @foreach (var i in Model.Items)
+        {
+            <tr><td>@i.ProductName</td><td>@i.Quantity</td><td class="text-nowrap">@Format.Money(i.UnitPrice)</td><td class="text-nowrap">@Format.Money(i.UnitPrice * i.Quantity)</td></tr>
+        }
+    </tbody>
+    <tfoot>@if (Model.Discount > 0) { <tr><td colspan="3">İndirim (@Model.CouponCode)</td><td class="text-success text-nowrap">-@Format.Money(Model.Discount)</td></tr> }<tr><th colspan="3">Toplam</th><th class="text-nowrap">@Format.Money(Model.Total)</th></tr></tfoot>
+</table>
+</div>

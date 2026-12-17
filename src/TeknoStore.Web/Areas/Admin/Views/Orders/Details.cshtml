@@ -1,0 +1,16 @@
+@model Order
+@{ ViewData["Title"] = "Sipariş #" + Model.Id; }
+<h1 class="h3 mb-3">Sipariş #@Model.Id</h1>
+<partial name="_OrderDetails" model="Model" />
+@if (Model.Status != OrderStatus.IptalEdildi)
+{
+    <form asp-action="UpdateStatus" asp-route-id="@Model.Id" method="post" class="d-flex gap-2 col-md-6">
+        <select class="form-select" name="status" aria-label="Durum">
+            @foreach (var s in Enum.GetValues<OrderStatus>())
+            {
+                <option value="@s" selected="@(Model.Status == s)">@Format.Status(s)</option>
+            }
+        </select>
+        <button class="btn btn-primary" type="submit">Güncelle</button>
+    </form>
+}

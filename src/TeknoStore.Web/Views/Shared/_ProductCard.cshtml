@@ -1,0 +1,38 @@
+@model Product
+@{
+    var favorite = (Context.Items["favorites"] as HashSet<int>)?.Contains(Model.Id) == true;
+    var path = Context.Request.Path + Context.Request.QueryString;
+}
+<article class="p-card">
+    <div class="p-media">
+        @if (Model.DiscountPercent > 0) { <span class="badge-off">%@Model.DiscountPercent indirim</span> }
+        <form asp-controller="Favorites" asp-action="Toggle" method="post">
+            <input type="hidden" name="productId" value="@Model.Id" />
+            <input type="hidden" name="returnUrl" value="@path" />
+            <button class="fav @(favorite ? "on" : "")" type="submit" aria-label="Favorilere ekle veya çıkar">@Icon.Draw("heart", 18)</button>
+        </form>
+        <a asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id">
+            <img src="@Model.ImageUrl" alt="@Model.Name" loading="lazy" />
+        </a>
+    </div>
+    <div class="p-body">
+        <span class="p-brand" lang="en">@Model.Brand</span>
+        <a class="p-name" asp-controller="Products" asp-action="Details" asp-route-id="@Model.Id">@Model.Name</a>
+        <partial name="_Stars" model="(Model.RatingAverage, Model.RatingCount)" />
+        <div class="p-price">
+            @if (Model.DiscountPercent > 0) { <del>@Format.Money(Model.OldPrice!.Value)</del> }
+            <strong>@Format.Money(Model.Price)</strong>
+        </div>
+        @if (Model.Stock > 0)
+        {
+            <form asp-controller="Cart" asp-action="Add" method="post">
+                <input type="hidden" name="productId" value="@Model.Id" />
+                <button class="btn btn-buy w-100" type="submit">Sepete ekle</button>
+            </form>
+        }
+        else
+        {
+            <button class="btn btn-light w-100" disabled>Tükendi</button>
+        }
+    </div>
+</article>

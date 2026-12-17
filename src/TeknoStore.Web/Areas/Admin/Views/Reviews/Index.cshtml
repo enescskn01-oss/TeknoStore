@@ -1,0 +1,20 @@
+@model PagedResult<Review>
+@{ ViewData["Title"] = "Yorumlar"; }
+<h1 class="page-title">Yorumlar <small>(@Model.TotalCount)</small></h1>
+<div class="panel table-responsive">
+    <table class="table align-middle mb-0">
+        <thead><tr><th>Ürün</th><th>Üye</th><th>Puan</th><th>Yorum</th><th>Tarih</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var r in Model.Items)
+            {
+                <tr>
+                    <td>@r.Product?.Name</td><td>@r.UserName</td><td class="text-warning text-nowrap">@(new string('★', r.Rating))</td>
+                    <td>@r.Comment</td><td class="text-nowrap">@r.CreatedAt.ToString("dd.MM.yyyy")</td>
+                    <td><form asp-action="Delete" asp-route-id="@r.Id" asp-route-page="@Model.Page" method="post" onsubmit="return confirm('Yorum silinsin mi?')">
+                        <button class="btn btn-sm btn-outline-danger" type="submit">Sil</button></form></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+<partial name="_Pager" model="new PagerModel(Model.Page, Model.TotalPages)" />

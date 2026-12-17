@@ -1,0 +1,35 @@
+@{
+    var current = ViewContext.RouteData.Values["controller"]?.ToString();
+    var menu = new[]
+    {
+        ("Dashboard", "Özet", "chart"), ("Products", "Ürünler", "box"), ("Categories", "Kategoriler", "grid"),
+        ("Orders", "Siparişler", "truck"), ("Users", "Üyeler", "users"), ("Coupons", "Kuponlar", "tag"), ("Reviews", "Yorumlar", "star")
+    };
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] | TeknoStore Yönetim</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="~/lib/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="admin">
+    <nav class="admin-side">
+        <a class="logo light" asp-area="Admin" asp-controller="Dashboard" asp-action="Index"><span class="logo-mark">T</span>Tekno<b>Store</b></a>
+        @foreach (var (controller, text, icon) in menu)
+        {
+            <a class="side-link @(current == controller ? "active" : "")" asp-area="Admin" asp-controller="@controller" asp-action="Index">@Icon.Draw(icon, 18) @text</a>
+        }
+        <a class="side-link mt-lg-auto" asp-area="" asp-controller="Home" asp-action="Index">@Icon.Draw("home", 18) Mağazaya dön</a>
+    </nav>
+    <main class="admin-main">
+        <partial name="_Message" />
+        @RenderBody()
+    </main>
+    <partial name="_Scripts" />
+    <script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+@model CheckoutViewModel
+@{ ViewData["Title"] = "Ödeme"; }
+<h1 class="page-title">Ödeme</h1>
+<div class="row g-4">
+    <form method="post" class="col-lg-8 panel" autocomplete="off">
+        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+        <h2 class="h5">Teslimat bilgileri</h2>
+        <div class="mb-3">
+            <label asp-for="FullName" class="form-label"></label>
+            <input asp-for="FullName" class="form-control" />
+            <span asp-validation-for="FullName" class="text-danger small"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Phone" class="form-label"></label>
+            <input asp-for="Phone" class="form-control" />
+            <span asp-validation-for="Phone" class="text-danger small"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="City" class="form-label"></label>
+            <input asp-for="City" class="form-control" />
+            <span asp-validation-for="City" class="text-danger small"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Address" class="form-label"></label>
+            <input asp-for="Address" class="form-control" />
+            <span asp-validation-for="Address" class="text-danger small"></span>
+        </div>
+        <h2 class="h5 mt-4">Kart bilgileri</h2>
+        <div class="mb-3">
+            <label asp-for="CardHolder" class="form-label"></label>
+            <input asp-for="CardHolder" class="form-control" />
+            <span asp-validation-for="CardHolder" class="text-danger small"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="CardNumber" class="form-label"></label>
+            <input asp-for="CardNumber" class="form-control" />
+            <span asp-validation-for="CardNumber" class="text-danger small"></span>
+        </div>
+        <div class="row">
+        <div class="mb-3 col-4">
+            <label asp-for="ExpiryMonth" class="form-label"></label>
+            <input asp-for="ExpiryMonth" class="form-control" />
+            <span asp-validation-for="ExpiryMonth" class="text-danger small"></span>
+        </div>
+        <div class="mb-3 col-4">
+            <label asp-for="ExpiryYear" class="form-label"></label>
+            <input asp-for="ExpiryYear" class="form-control" />
+            <span asp-validation-for="ExpiryYear" class="text-danger small"></span>
+        </div>
+        <div class="mb-3 col-4">
+            <label asp-for="Cvv" class="form-label"></label>
+            <input asp-for="Cvv" class="form-control" />
+            <span asp-validation-for="Cvv" class="text-danger small"></span>
+        </div>
+        </div>
+        <button class="btn btn-success btn-lg" type="submit">Siparişi tamamla</button>
+    </form>
+    <aside class="col-lg-4">
+        <div class="card card-body">
+            <h2 class="h5">Sipariş özeti</h2>
+            @foreach (var item in Model.Cart!.Items)
+            {
+                <div class="d-flex justify-content-between small mb-1"><span>@item.Quantity × @item.Name</span><span>@Format.Money(item.LineTotal)</span></div>
+            }
+            <hr />
+            @if (Model.Cart.Discount > 0) { <div class="d-flex justify-content-between text-success"><span>İndirim (@Model.Cart.CouponCode)</span><span>-@Format.Money(Model.Cart.Discount)</span></div> }
+            <div class="d-flex justify-content-between fw-bold"><span>Toplam</span><span>@Format.Money(Model.Cart.Total)</span></div>
+        </div>
+    </aside>
+</div>

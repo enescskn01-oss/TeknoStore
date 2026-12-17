@@ -1,0 +1,51 @@
+@model PagedResult<Product>
+@{
+    ViewData["Title"] = "Ürünler";
+    var search = Context.Request.Query["search"].ToString();
+    var categoryId = Context.Request.Query["categoryId"].ToString();
+    var categories = (List<Category>)ViewData["Categories"]!;
+}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="page-title mb-0">Ürünler <small>(@Model.TotalCount)</small></h1>
+    <a class="btn btn-primary" asp-action="Create">+ Yeni ürün</a>
+</div>
+<div class="panel">
+    <form method="get" class="row g-2 mb-3">
+        <div class="col-md-6"><input class="form-control" name="search" value="@search" placeholder="Ürün veya marka ara" /></div>
+        <div class="col-md-4">
+            <select class="form-select" name="categoryId" data-autosubmit aria-label="Kategori">
+                <option value="">Tüm kategoriler</option>
+                @foreach (var c in categories)
+                {
+                    <option value="@c.Id" selected="@(categoryId == c.Id.ToString())">@c.Name</option>
+                }
+            </select>
+        </div>
+        <div class="col-md-2"><button class="btn btn-outline-primary w-100" type="submit">Ara</button></div>
+    </form>
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead><tr><th>Ürün</th><th>Kategori</th><th>Fiyat</th><th>Stok</th><th>Satış</th><th>Durum</th><th></th></tr></thead>
+            <tbody>
+                @foreach (var p in Model.Items)
+                {
+                    <tr>
+                        <td><img class="thumb me-2" src="@p.ImageUrl" alt="" />@p.Name</td>
+                        <td>@p.Category?.Name</td>
+                        <td class="text-nowrap">@Format.Money(p.Price)</td>
+                        <td><span class="badge @(p.Stock == 0 ? "text-bg-danger" : p.Stock < 5 ? "text-bg-warning" : "text-bg-light")">@p.Stock</span></td>
+                        <td>@p.SoldCount</td>
+                        <td>@(p.IsActive ? "Satışta" : "Pasif")</td>
+                        <td class="text-end text-nowrap">
+                            <a class="btn btn-sm btn-outline-primary" asp-action="Edit" asp-route-id="@p.Id">Düzenle</a>
+                            <form class="d-inline" asp-action="Delete" asp-route-id="@p.Id" method="post" onsubmit="return confirm('Ürün silinsin mi?')">
+                                <button class="btn btn-sm btn-outline-danger" type="submit">Sil</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <partial name="_Pager" model="new PagerModel(Model.Page, Model.TotalPages)" />
+</div>

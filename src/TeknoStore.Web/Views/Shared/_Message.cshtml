@@ -1,0 +1,4 @@
+@if (TempData["Message"] is string message)
+{
+    <div class="toast-note alert alert-@TempData["MessageType"] shadow" role="alert">@message</div>
+}

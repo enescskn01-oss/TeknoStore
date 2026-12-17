@@ -1,0 +1,14 @@
+@model CouponFormViewModel
+@{ ViewData["Title"] = Model.Id == 0 ? "Yeni kupon" : "Kuponu düzenle"; }
+<h1 class="page-title">@ViewData["Title"]</h1>
+<form method="post" asp-action="Save" class="panel col-lg-6">
+    <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3"><label asp-for="Code" class="form-label"></label><input asp-for="Code" class="form-control" /><span asp-validation-for="Code" class="text-danger small"></span></div>
+    <div class="mb-3"><label asp-for="Percent" class="form-label"></label><input asp-for="Percent" class="form-control" /><span asp-validation-for="Percent" class="text-danger small"></span></div>
+    <div class="mb-3"><label asp-for="MinTotal" class="form-label"></label><input asp-for="MinTotal" class="form-control" /><span asp-validation-for="MinTotal" class="text-danger small"></span></div>
+    <div class="mb-3"><label asp-for="ExpiresAt" class="form-label"></label><input asp-for="ExpiresAt" class="form-control" /></div>
+    <div class="form-check mb-3"><input asp-for="IsActive" class="form-check-input" /><label asp-for="IsActive" class="form-check-label"></label></div>
+    <button class="btn btn-primary" type="submit">Kaydet</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Vazgeç</a>
+</form>

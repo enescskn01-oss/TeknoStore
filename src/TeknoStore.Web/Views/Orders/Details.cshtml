@@ -1,0 +1,5 @@
+@model Order
+@{ ViewData["Title"] = "Sipariş #" + Model.Id; }
+<h1 class="h3 mb-3">Sipariş #@Model.Id</h1>
+<partial name="_OrderDetails" model="Model" />
+<a asp-action="Index">← Siparişlerime dön</a>

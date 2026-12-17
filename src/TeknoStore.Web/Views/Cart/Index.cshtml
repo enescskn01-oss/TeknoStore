@@ -1,0 +1,61 @@
+@model CartSummary
+@{ ViewData["Title"] = "Sepetim"; var shipping = Model.SubTotal >= 5000; }
+<h1 class="page-title">Sepetim <small>(@Model.Count ürün)</small></h1>
+@if (Model.Items.Count == 0)
+{
+    <div class="empty">@Icon.Draw("cart", 44)<h2>Sepetiniz boş</h2><a class="btn btn-primary" asp-controller="Products" asp-action="Index">Alışverişe başla</a></div>
+}
+else
+{
+    <div class="row g-4">
+        <div class="col-lg-8">
+            @foreach (var item in Model.Items)
+            {
+                <div class="cart-line">
+                    <a asp-controller="Products" asp-action="Details" asp-route-id="@item.ProductId"><img src="@item.ImageUrl" alt="" /></a>
+                    <div class="flex-grow-1">
+                        <a class="p-name" asp-controller="Products" asp-action="Details" asp-route-id="@item.ProductId">@item.Name</a>
+                        <small>Birim fiyat: @Format.Money(item.UnitPrice)</small>
+                        <div class="d-flex gap-2 mt-2">
+                            <form asp-action="Update" method="post" class="d-flex gap-1">
+                                <input type="hidden" name="productId" value="@item.ProductId" />
+                                <input class="form-control form-control-sm qty" type="number" name="quantity" value="@item.Quantity" min="0" max="@item.Stock" aria-label="Adet" data-autosubmit />
+                            </form>
+                            <form asp-action="Remove" method="post">
+                                <input type="hidden" name="productId" value="@item.ProductId" />
+                                <button class="btn btn-sm btn-outline-danger" type="submit">@Icon.Draw("trash", 14) Sil</button>
+                            </form>
+                        </div>
+                    </div>
+                    <strong>@Format.Money(item.LineTotal)</strong>
+                </div>
+            }
+        </div>
+        <aside class="col-lg-4">
+            <div class="panel summary">
+                <h2>Sipariş özeti</h2>
+                @if (Model.CouponCode == null)
+                {
+                    <form asp-action="Coupon" method="post" class="input-group mb-3">
+                        <input class="form-control" name="code" placeholder="İndirim kuponu" aria-label="İndirim kuponu" />
+                        <button class="btn btn-outline-primary" type="submit">Uygula</button>
+                    </form>
+                }
+                else
+                {
+                    <form asp-action="RemoveCoupon" method="post" class="coupon-on">
+                        <span>@Icon.Draw("tag", 16) <b>@Model.CouponCode</b> uygulandı</span>
+                        <button class="btn btn-sm btn-link text-danger" type="submit">Kaldır</button>
+                    </form>
+                }
+                <dl>
+                    <dt>Ara toplam</dt><dd>@Format.Money(Model.SubTotal)</dd>
+                    @if (Model.Discount > 0) { <dt>İndirim</dt><dd class="text-success">-@Format.Money(Model.Discount)</dd> }
+                    <dt>Kargo</dt><dd>@(shipping ? "Ücretsiz" : "Alıcı ödemeli")</dd>
+                    <dt class="total">Toplam</dt><dd class="total">@Format.Money(Model.Total)</dd>
+                </dl>
+                <a class="btn btn-buy btn-lg w-100" asp-controller="Checkout" asp-action="Index">Ödemeye geç</a>
+            </div>
+        </aside>
+    </div>
+}

@@ -1,0 +1,128 @@
+@inject ICartStore CartStore
+@inject ICategoryService CategoryService
+@inject IFavoriteService FavoriteService
+@inject Microsoft.AspNetCore.Identity.UserManager<ApplicationUser> Users
+@{
+    var cartCount = CartStore.Load().Sum(l => l.Quantity);
+    var categories = await CategoryService.GetAllAsync();
+    var signedIn = User.Identity?.IsAuthenticated == true;
+    var favorites = signedIn ? await FavoriteService.GetIdsAsync(Users.GetUserId(User)!) : new HashSet<int>();
+    Context.Items["favorites"] = favorites;
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] | TeknoStore</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="~/lib/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <div class="topbar d-none d-md-block">
+        <div class="container d-flex justify-content-between">
+            <span>5.000 ₺ üzeri siparişlerde ücretsiz kargo · HOSGELDIN10 koduyla %10 indirim</span>
+            <span><a asp-controller="Orders" asp-action="Index" asp-area="">Sipariş takibi</a></span>
+        </div>
+    </div>
+    <header class="site-header sticky-top">
+        <div class="container d-flex flex-wrap align-items-center gap-3 py-3">
+            <a class="logo" asp-controller="Home" asp-action="Index"><span class="logo-mark">T</span>Tekno<b>Store</b></a>
+            <form class="search order-3 order-lg-2" asp-controller="Products" asp-action="Index" method="get" role="search">
+                @Icon.Draw("search")
+                <input type="search" name="Search" placeholder="Ürün, marka veya kategori ara" aria-label="Ara" value="@Context.Request.Query["Search"]" />
+                <button type="submit">Ara</button>
+            </form>
+            <nav class="header-actions ms-auto order-2 order-lg-3">
+                @if (signedIn)
+                {
+                    <div class="dropdown">
+                        <button class="action" data-bs-toggle="dropdown" aria-expanded="false">@Icon.Draw("user", 22)<span>Hesabım</span></button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow">
+                            <li><a class="dropdown-item" asp-controller="Account" asp-action="Profile">Profilim</a></li>
+                            <li><a class="dropdown-item" asp-controller="Orders" asp-action="Index">Siparişlerim</a></li>
+                            <li><a class="dropdown-item" asp-controller="Favorites" asp-action="Index">Favorilerim</a></li>
+                            @if (User.IsInRole(Roles.Admin))
+                            {
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item fw-semibold" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Yönetim Paneli</a></li>
+                            }
+                            <li><hr class="dropdown-divider" /></li>
+                            <li>
+                                <form asp-controller="Account" asp-action="Logout" method="post">
+                                    <button class="dropdown-item text-danger" type="submit">Çıkış yap</button>
+                                </form>
+                            </li>
+                        </ul>
+                    </div>
+                }
+                else
+                {
+                    <a class="action" asp-controller="Account" asp-action="Login">@Icon.Draw("user", 22)<span>Giriş yap</span></a>
+                }
+                <a class="action" asp-controller="Favorites" asp-action="Index">@Icon.Draw("heart", 22)<span>Favoriler</span>@if (favorites.Count > 0) { <em>@favorites.Count</em> }</a>
+                <a class="action" asp-controller="Cart" asp-action="Index">@Icon.Draw("cart", 22)<span>Sepetim</span>@if (cartCount > 0) { <em>@cartCount</em> }</a>
+            </nav>
+        </div>
+        <div class="category-bar">
+            <div class="container scroller">
+                <a class="all" asp-controller="Products" asp-action="Index">@Icon.Draw("grid", 16) Tüm Ürünler</a>
+                @foreach (var c in categories)
+                {
+                    <a asp-controller="Products" asp-action="Index" asp-route-CategoryId="@c.Id"
+                       class="@(Context.Request.Query["CategoryId"] == c.Id.ToString() ? "active" : "")">@c.Name</a>
+                }
+                <a class="deal" asp-controller="Products" asp-action="Index" asp-route-OnSaleOnly="true">Fırsatlar</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-4 flex-grow-1">
+        <partial name="_Message" />
+        @RenderBody()
+    </main>
+
+    <section class="perks">
+        <div class="container row row-cols-2 row-cols-lg-4 g-3 mx-auto">
+            <div class="col">@Icon.Draw("truck", 28)<div><b>Hızlı teslimat</b><span>Aynı gün kargo</span></div></div>
+            <div class="col">@Icon.Draw("shield", 28)<div><b>2 yıl garanti</b><span>Tüm ürünlerde</span></div></div>
+            <div class="col">@Icon.Draw("refresh", 28)<div><b>14 gün iade</b><span>Koşulsuz iade hakkı</span></div></div>
+            <div class="col">@Icon.Draw("card", 28)<div><b>Güvenli ödeme</b><span>Kart bilgisi saklanmaz</span></div></div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container row mx-auto g-4">
+            <div class="col-md-5">
+                <div class="logo light"><span class="logo-mark">T</span>Tekno<b>Store</b></div>
+                <p>Teknoloji ve ev elektroniği mağazası.</p>
+            </div>
+            <div class="col-6 col-md-4">
+                <h2>Kategoriler</h2>
+                @foreach (var c in categories.Take(6))
+                {
+                    <a asp-controller="Products" asp-action="Index" asp-route-CategoryId="@c.Id" asp-area="">@c.Name</a>
+                }
+            </div>
+            <div class="col-6 col-md-3">
+                <h2>Hesap</h2>
+                @if (signedIn)
+                {
+                    <a asp-controller="Account" asp-action="Profile" asp-area="">Profilim</a>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login" asp-area="">Giriş yap</a>
+                    <a asp-controller="Account" asp-action="Register" asp-area="">Üye ol</a>
+                }
+                <a asp-controller="Orders" asp-action="Index" asp-area="">Siparişlerim</a>
+                <a asp-controller="Favorites" asp-action="Index" asp-area="">Favorilerim</a>
+            </div>
+        </div>
+    </footer>
+    <partial name="_Scripts" />
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

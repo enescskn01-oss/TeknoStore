@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ZnLEIfb9jd8N1twfOtGXrmkUbf2bUW12eVfCqBSS+i0=",
+  "Source": "TeknoStore.API",
+  "BasePath": "_content/TeknoStore.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
